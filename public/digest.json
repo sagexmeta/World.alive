@@ -1,77 +1,8 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-11T23:59:48.460160+00:00",
-  "digest_words": 244,
+  "generated_at": "2026-12-12T07:02:11.571916+00:00",
+  "digest_words": 245,
   "clusters": [
-    {
-      "headline": "Israeli spyware executive says his software was sold to Greek intelligence service",
-      "countries": [
-        "Israel"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 2,
-      "summary": "\n\n  \n      \n      \nIsraeli spyware executive says his software was sold to Greek intelligence service\n\n    \n    \n\n        \n    \n                \n\nGreece\u2019s intelligence services bought and exclusively operated spyware from a company operated by a former Israeli intelligence officer, the founder of th",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-spyware-executive-says-his-software-was-sold-greek-intelligence",
-        "https://www.middleeasteye.net/news/israeli-spyware-executive-says-his-software-was-sold-greek-intelligence-service"
-      ]
-    },
-    {
-      "headline": "Eritreans flee to the mountains as military call-up intensifies",
-      "countries": [],
-      "regions": [
-        "Africa",
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Africa: Senior U.S. Government Delegation of 48 Officials To Attend 2026 U.S.-Africa Business Summit In Mauritius",
-      "countries": [
-        "United States"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Corporate Council on Africa] Under Secretary of State for Political Affairs Allison M. Hooker to lead high-level delegation representing U.S. diplomatic, trade, investment, development finance and security institutions",
-      "links": [
-        "https://allafrica.com/stories/202612060160.html"
-      ]
-    },
-    {
-      "headline": "South Africa: Aviation Authority Probes OR Tambo Security Breach - South African News Briefs - December 11, 2026",
-      "countries": [
-        "South Africa"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[allAfrica]",
-      "links": [
-        "https://allafrica.com/stories/202612110197.html"
-      ]
-    },
-    {
-      "headline": "CNA Explains: Why airlines downgrade passengers in premium classes and what travellers can do about it",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "A Chinese passenger's downgrade from first class on an American Airlines flight has sparked debate online. How do airlines decide who gets moved to a lower cabin class, and what rights do affected passengers have?",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/why-airlines-downgrade-passengers-cna-explains-6709791"
-      ]
-    },
     {
       "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
       "countries": [
@@ -93,9 +24,9 @@
         "Middle East"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \n'This is for Europa': Shooter at Milwaukee mosque kills imam's son, leaves white supremacy manifesto\n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nFri, 12/11/2026 - 21:05\n\n        \n      \n    \n      \n    \n                At least two people have been ki",
+      "summary": "\n\n  \n      \n      \n'This is for Europa': Shooter at Milwaukee mosque kills imam's son, leaves white supremacy manifesto\n\n    \n    \n\n        \n    \n                A shooting at the Milwaukee Islamic Dawah Center in the state of Wisconsin on Friday has left the imam's 21-year-old son dead.&nbsp;\n\nOne ",
       "links": [
-        "https://www.middleeasteye.net/news/europa-shooter-milwaukee-mosque-left-white-supremacy-manifesto"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/europa-shooter-milwaukee-mosque-kills-imams-son-leaves-white-supremacy-1"
       ]
     },
     {
@@ -123,29 +54,17 @@
       ]
     },
     {
-      "headline": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+      "headline": "\u2018Try before you buy\u2019: China\u2019s dog rental platforms offer pet lovers a glimpse into ownership",
       "countries": [
-        "United States"
+        "China"
       ],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "",
+      "summary": "Online platforms like Wangbu are connecting dog owners with animal lovers looking to spend time with a pet, while helping prospective owners decide whether they are ready for one of their own.",
       "links": [
-        "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391"
-      ]
-    },
-    {
-      "headline": "England draw Morocco, Colombia and Denmark in World Cup group as Wiegman warns of tough test",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "",
-      "links": [
-        "https://www.channelnewsasia.com/sport/england-draw-morocco-colombia-and-denmark-in-world-cup-group-wiegman-warns-tough-test-6711356"
+        "https://www.channelnewsasia.com/east-asia/dog-rental-china-pet-owners-companionship-6710586"
       ]
     },
     {
@@ -162,7 +81,85 @@
       "links": [
         "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
       ]
+    },
+    {
+      "headline": "Beyond Tokyo Skytree: Finding the soul of old Japan in Sumida\u2019s bathhouses and backstreets",
+      "countries": [
+        "Japan"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Outside of Tokyo\u2019s usual tourist hotspots, Sumida offers a glimpse of old Japan through its traditional bathhouses, artisan workshops and close-knit neighbourhoods. But as tourism grows, can the ward preserve its old-world charm?",
+      "links": [
+        "https://www.channelnewsasia.com/lifestyle/travel/tokyo-sumida-old-japan-tourism-local-traditions-6595126"
+      ]
+    },
+    {
+      "headline": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "countries": [
+        "Pakistan"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "outlets": 1,
+      "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Guinea Bissau: Guinea-Bissau Needs More Than Elections to Break Its Cycle of Instability",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[ISS] Postponing elections until 2028 without consensus could worsen tensions within the military and among political and civil society actors.",
+      "links": [
+        "https://allafrica.com/stories/202612110321.html"
+      ]
+    },
+    {
+      "headline": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "countries": [
+        "Israel"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "outlets": 1,
+      "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+      "links": [
+        "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+      ]
+    },
+    {
+      "headline": "World\u2019s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "A British great-grandmother who held the record as the world\u2019s oldest person has died aged 117.\nEthel Caterham died in her sleep at a care home in Surrey on Thursday morning, according to LongeviQuest, an organisation which tracks the world\u2019s oldest people.\nBorn in Shipton Bellinger, Hampshire, on A",
+      "links": [
+        "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii"
+      ]
+    },
+    {
+      "headline": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Luigi Mangione allegedly stalked and fatally shot UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024.",
+      "links": [
+        "https://www.channelnewsasia.com/world/luigi-mangione-prosecutors-seek-life-sentence-6711801"
+      ]
     }
   ],
-  "narrative": "State of the World - 2026-12-11 (extractive mode)\n\n* Israeli spyware executive says his software was sold to Greek intelligence service (Section Feed, 2 outlets)\n* Eritreans flee to the mountains as military call-up intensifies (BBC News, 2 outlets)\n* Africa: Senior U.S. Government Delegation of 48 Officials To Attend 2026 U.S.-Africa Business Summit In Mauritius (AllAfrica News: Latest, 1 outlets)\n* South Africa: Aviation Authority Probes OR Tambo Security Breach - South African News Briefs - December 11, 2026 (AllAfrica News: Latest, 1 outlets)\n* CNA Explains: Why airlines downgrade passengers in premium classes and what travellers can do about it (Latest News, 1 outlets)\n* 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef (BBC News, 1 outlets)\n* 'This is for Europa': Shooter at Milwaukee mosque kills imam's son, leaves white supremacy manifesto (Section Feed, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system (Latest News, 1 outlets)\n* In potential boon for AI firms, funding bill would give Trump control over US Copyright Office (Latest News, 1 outlets)\n* England draw Morocco, Colombia and Denmark in World Cup group as Wiegman warns of tough test (Latest News, 1 outlets)\n* Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference (NPR Topics: World, 1 outlets)"
+  "narrative": "State of the World - 2026-12-12 (extractive mode)\n\n* 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef (BBC News, 1 outlets)\n* 'This is for Europa': Shooter at Milwaukee mosque kills imam's son, leaves white supremacy manifesto (Section Feed, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system (Latest News, 1 outlets)\n* \u2018Try before you buy\u2019: China\u2019s dog rental platforms offer pet lovers a glimpse into ownership (Latest News, 1 outlets)\n* Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference (NPR Topics: World, 1 outlets)\n* Beyond Tokyo Skytree: Finding the soul of old Japan in Sumida\u2019s bathhouses and backstreets (Latest News, 1 outlets)\n* Men posing as hockey players for US visas admit never playing hockey, Pakistan police say (BBC News, 1 outlets)\n* Guinea Bissau: Guinea-Bissau Needs More Than Elections to Break Its Cycle of Instability (AllAfrica News: Latest, 1 outlets)\n* GOP leaders at odds on how to fund government. And, Israel to swear in a new government (NPR Topics: World, 1 outlets)\n* World\u2019s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII (News - South China Morning Post, 1 outlets)\n* US prosecutors seek life sentence for Mangione over health insurance executive killing (Latest News, 1 outlets)"
 }
