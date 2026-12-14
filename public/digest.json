@@ -1,37 +1,24 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-13T07:02:09.130719+00:00",
-  "digest_words": 240,
+  "generated_at": "2026-12-14T07:13:58.540807+00:00",
+  "digest_words": 262,
   "clusters": [
     {
-      "headline": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "countries": [],
-      "regions": [
-        "Africa",
-        "Europe"
+      "headline": "Africa: 2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships",
+      "countries": [
+        "United States"
       ],
-      "outlets": 2,
-      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Africa: All of Africa Today - December 11, 2026",
-      "countries": [],
       "regions": [
         "Africa"
       ],
-      "outlets": 2,
-      "summary": "[allAfrica]",
+      "outlets": 1,
+      "summary": "[Corporate Council on Africa] Pailles, Mauritius -- $5.88 billion in agreements and commitments announced; C&#xf4;te d'Ivoire to host the 2027 Summit, marking the first in West Africa",
       "links": [
-        "https://allafrica.com/stories/202612110204.html",
-        "https://allafrica.com/stories/202612100173.html"
+        "https://allafrica.com/stories/202612110437.html"
       ]
     },
     {
-      "headline": "South Africa: Aviation Authority Probes OR Tambo Security Breach - South African News Briefs - December 11, 2026",
+      "headline": "South Africa: Border Operations Stabilise Ahead of Holiday Rush - South African News Briefs - December 14, 2026",
       "countries": [
         "South Africa"
       ],
@@ -41,19 +28,73 @@
       "outlets": 1,
       "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612110197.html"
+        "https://allafrica.com/stories/202612140127.html"
       ]
     },
     {
-      "headline": "GPS' landslide win in state polls hands Sarawak greater leverage in Putrajaya talks, GE16 arithmetic",
+      "headline": "'Korang dah ready?': BTS surprise Malaysian ARMYs with Malay phrases and throwback songs at KL concerts",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "Experts however caution that moving forward, managing internal cohesion, leadership succession and democratic accountability remains a challenge.",
+      "summary": "The seven members went beyond the usual Malay greetings, incorporating everyday Malaysian slang such as \"korang\" and \"seronok tak\" into their onstage banter during their return to Malaysia after 11 years.",
       "links": [
-        "https://www.channelnewsasia.com/asia/sarawak-state-election-gps-landslide-win-putrajaya-6712781"
+        "https://www.channelnewsasia.com/lifestyle/entertainment/bts-speaks-malay-kuala-lumpur-arirang-concert-6714191"
+      ]
+    },
+    {
+      "headline": "Uganda: Muhoozi Threatens to Behead Homosexuals As He Signals Review of Uganda's Anti-Homosexuality Act",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Capital FM] Nairobi -- Uganda's Chief of Defence Forces (CDF), General Muhoozi Kainerugaba, has threatened severe punishment for homosexuals serving in the country's military and security agencies, while suggesting that Uganda could consider removing its controversial Anti-Homosexuality Act (AHA).",
+      "links": [
+        "https://allafrica.com/stories/202612140049.html"
+      ]
+    },
+    {
+      "headline": "South Africa: Five Years On, Justice for Babita Deokaran Remains Elusive, Whistleblowers Remain Exposed",
+      "countries": [
+        "South Africa"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Daily Maverick] The Public Protector, the chair of the Public Service Commission and Special Investigating Unit investigators joined former judges, civil society, business, academics, students and whistleblowers at the second Babita Deokaran Annual Lecture. The unit told them there is 'no movement'",
+      "links": [
+        "https://allafrica.com/stories/202612140035.html"
+      ]
+    },
+    {
+      "headline": "You can catch this Singaporean actress in new Netflix and Disney+ shows that premiered this December",
+      "countries": [
+        "Singapore"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Anjana Vasan plays Elizabeth Bennet's aunt in Pride And Prejudice and a London police officer in Only Murders In London.",
+      "links": [
+        "https://www.channelnewsasia.com/lifestyle/entertainment/anjana-vasan-singaporean-pride-prejudice-only-murders-6713986"
+      ]
+    },
+    {
+      "headline": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian",
+      "countries": [
+        "Israel"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 1,
+      "summary": "\n\n  \n      \n      \nGaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian\n\n    \n    \n\n        \n    \n                At least one person has been killed and several others injured in an Israeli drone attack in Khan Younis, Al Jazeera reported on Sunday, citi",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-seven-after-israeli-attack-khan-younis-kills-least"
       ]
     },
     {
@@ -69,7 +110,46 @@
       ]
     },
     {
-      "headline": "\u2018Marrying herself\u2019: dying Chinese woman, 22, holds own wedding-funeral, moves millions online",
+      "headline": "Kenya: Ruto Heads to U.S. for Trump-Hosted G20 Summit As Kenya Seeks Trade, Investment Deals",
+      "countries": [
+        "United States",
+        "Kenya"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Capital FM] Nairobi -- President William Ruto will travel to the United States this weekend to attend the Group of 20 (G20) Leaders' Summit in Miami, Florida, where he is expected to engage world leaders on global economic growth, trade, technological innovation and energy security.",
+      "links": [
+        "https://allafrica.com/stories/202612140045.html"
+      ]
+    },
+    {
+      "headline": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency",
+      "countries": [],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 1,
+      "summary": "\n\n  \n      \n      \nTwo children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency\n\n    \n    \n\n        \n    \n                Two children were killed and 17 civilians injured in Houthi shelling and sniper attacks on the beseiged city of Taiz, according to the Saudi-backed",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/two-children-killed-17-civilians-injured-houthi-attacks-taiz-says-yemen"
+      ]
+    },
+    {
+      "headline": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+      "countries": [],
+      "regions": [
+        "Europe"
+      ],
+      "outlets": 1,
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Buy Chinese gold miners\u2019 shares, as metal will return to record levels, Goldman Sachs says",
       "countries": [
         "China"
       ],
@@ -77,88 +157,11 @@
         "Asia"
       ],
       "outlets": 1,
-      "summary": "In central China, a young woman who had battled cancer for seven years held a ceremony combining her wedding and funeral to show her loved ones that her life had been meaningful.\nLi Qing, a 22-year-old from Hunan province nicknamed \u201cLittle Butterfly,\u201d was living with late-stage synovial sarcoma.\nHer",
+      "summary": "Shares in major Chinese gold miners listed in Hong Kong are poised to rise, according to Wall Street investment bank Goldman Sachs, which has a bullish view on long-term gold prices and expects more overseas acquisitions to offset domestic headwinds.\nGold could climb to US$4,650 an ounce by the end ",
       "links": [
-        "https://www.scmp.com/news/people-culture/trending-china/article/3377860/marrying-herself-dying-chinese-woman-22-holds-own-wedding-funeral-moves-millions-online"
-      ]
-    },
-    {
-      "headline": "Is there a link between tattoos and cancer? Doctors weigh in on ink colours, size and removal",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Studies have raised questions about whether tattoo ink increases the risk of lymphoma and skin cancer. Three cancer specialists explain what happens to tattoo pigments inside your body, whether bigger tattoos are riskier and if you should consider getting yours removed.",
-      "links": [
-        "https://www.channelnewsasia.com/lifestyle/wellness/tattoos-cancer-risk-lymphoma-skin-cancer-6600936"
-      ]
-    },
-    {
-      "headline": "Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'",
-      "countries": [
-        "Israel",
-        "Iran"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 1,
-      "summary": "\n\n  \n      \n      \nIran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'\n\n    \n    \n\n        \n    \n                Iran has slammed International Atomic Energy Agency Director General Rafael Grossi's remarks describing the US and Israel's attacks on Iranian nucle",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/iran-slams-iaea-chief-describing-us-israel-attacks-nuclear-sites"
-      ]
-    },
-    {
-      "headline": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "The mosque's leaders hailed 21-year-old David Alston, known to others by his Muslim name, Dawud, for rushing towards the gunman and saving the lives of the dozens of people inside getting ready for prayers.",
-      "links": [
-        "https://www.channelnewsasia.com/world/milwaukee-mosque-leaders-praise-sacrifice-man-killed-gunman-6712586"
-      ]
-    },
-    {
-      "headline": "Is there such a thing as too much sleep? What sleeping longer could mean for your health",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "We asked experts whether getting more than the typical seven to nine hours was cause for concern.",
-      "links": [
-        "https://www.channelnewsasia.com/lifestyle/wellness/too-much-sleep-6599866"
-      ]
-    },
-    {
-      "headline": "Guinea Bissau: Guinea-Bissau Needs More Than Elections to Break Its Cycle of Instability",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[ISS] Postponing elections until 2028 without consensus could worsen tensions within the military and among political and civil society actors.",
-      "links": [
-        "https://allafrica.com/stories/202612110321.html"
-      ]
-    },
-    {
-      "headline": "Bangkok air pollution exceeds safe limits in 10 districts, could worsen in coming week",
-      "countries": [
-        "Thailand"
-      ],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Fine dust pollution exceeded Thailand\u2019s safety threshold of 37.5 micrograms per cubic metre in several Bangkok districts on Sunday (Dec 13), including areas popular with shoppers and tourists, with air quality expected to worsen until Dec 18.",
-      "links": [
-        "https://www.channelnewsasia.com/asia/bangkok-air-pollution-exceeds-safe-limits-in-10-districts-could-worsen-in-coming-week-6712726"
+        "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-13 (extractive mode)\n\n* Eritrea threatens UK with 'reciprocal measures' over visa ban (BBC News, 2 outlets)\n* Africa: All of Africa Today - December 11, 2026 (AllAfrica News: Latest, 2 outlets)\n* South Africa: Aviation Authority Probes OR Tambo Security Breach - South African News Briefs - December 11, 2026 (AllAfrica News: Latest, 1 outlets)\n* GPS' landslide win in state polls hands Sarawak greater leverage in Putrajaya talks, GE16 arithmetic (Latest News, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* \u2018Marrying herself\u2019: dying Chinese woman, 22, holds own wedding-funeral, moves millions online (News - South China Morning Post, 1 outlets)\n* Is there a link between tattoos and cancer? Doctors weigh in on ink colours, size and removal (Latest News, 1 outlets)\n* Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success' (Section Feed, 1 outlets)\n* Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives (Latest News, 1 outlets)\n* Is there such a thing as too much sleep? What sleeping longer could mean for your health (Latest News, 1 outlets)\n* Guinea Bissau: Guinea-Bissau Needs More Than Elections to Break Its Cycle of Instability (AllAfrica News: Latest, 1 outlets)\n* Bangkok air pollution exceeds safe limits in 10 districts, could worsen in coming week (Latest News, 1 outlets)"
+  "narrative": "State of the World - 2026-12-14 (extractive mode)\n\n* Africa: 2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships (AllAfrica News: Latest, 1 outlets)\n* South Africa: Border Operations Stabilise Ahead of Holiday Rush - South African News Briefs - December 14, 2026 (AllAfrica News: Latest, 1 outlets)\n* 'Korang dah ready?': BTS surprise Malaysian ARMYs with Malay phrases and throwback songs at KL concerts (Latest News, 1 outlets)\n* Uganda: Muhoozi Threatens to Behead Homosexuals As He Signals Review of Uganda's Anti-Homosexuality Act (AllAfrica News: Latest, 1 outlets)\n* South Africa: Five Years On, Justice for Babita Deokaran Remains Elusive, Whistleblowers Remain Exposed (AllAfrica News: Latest, 1 outlets)\n* You can catch this Singaporean actress in new Netflix and Disney+ shows that premiered this December (Latest News, 1 outlets)\n* Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian (Section Feed, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Kenya: Ruto Heads to U.S. for Trump-Hosted G20 Summit As Kenya Seeks Trade, Investment Deals (AllAfrica News: Latest, 1 outlets)\n* Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency (Section Feed, 1 outlets)\n* Family of chef killed in NYC subway attack calls for unity as rallies honour him across US (BBC News, 1 outlets)\n* Buy Chinese gold miners\u2019 shares, as metal will return to record levels, Goldman Sachs says (News - South China Morning Post, 1 outlets)"
 }
