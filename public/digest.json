@@ -1,41 +1,70 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-15T07:04:11.377323+00:00",
-  "digest_words": 254,
+  "generated_at": "2026-12-16T07:02:06.908088+00:00",
+  "digest_words": 233,
   "clusters": [
     {
-      "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "headline": "South Africa's top court strikes down rape law in landmark ruling on consent",
       "countries": [
-        "Nigeria",
-        "Ukraine"
+        "South Africa"
       ],
       "regions": [
         "Africa",
         "Europe"
       ],
       "outlets": 2,
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey",
+      "headline": "Belgium confirms raids on houses linked to DR Congo president",
+      "countries": [],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "Nine relatives of F\u00e9lix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Turkey will 'quickly receive' F-35 warplanes, Trump says",
       "countries": [
-        "Singapore"
+        "United States",
+        "Turkey"
       ],
       "regions": [
-        "Asia"
+        "Middle East"
       ],
-      "outlets": 1,
-      "summary": "Economists also raised their growth forecast for 2026 to 6 per cent, while lowering inflation forecasts for both this year and next.",
+      "outlets": 2,
+      "summary": "\n\n  \n      \n      \nTurkey will 'quickly receive' F-35 warplanes, Trump says\n\n    \n    \n\n        \n    \n                Turkey&nbsp;will \u201cquickly\u201d receive \u201ca lot\u201d of&nbsp;F-35 warplanes,&nbsp;US&nbsp;President Donald Trump said on Tuesday, after confirming that Turkey no longer possessed a Russian air",
       "links": [
-        "https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-will-quickly-receive-f-35-warplanes-trump-says",
+        "https://www.middleeasteye.net/news/turkey-will-quickly-receive-f-35-warplanes-trump-says"
       ]
     },
     {
-      "headline": "South Africa: Firefighters Battle Blaze at Durban Shopping Centre - South African News Briefs - December 15, 2026",
+      "headline": "Africa: 2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships",
+      "countries": [
+        "United States"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Corporate Council on Africa] Pailles, Mauritius -- $5.88 billion in agreements and commitments announced; C&#xf4;te d'Ivoire to host the 2027 Summit, marking the first in West Africa",
+      "links": [
+        "https://allafrica.com/stories/202612110437.html"
+      ]
+    },
+    {
+      "headline": "South Africa: Cachalia Raises Alarm Over Criminal Infiltration - South African News Briefs - December 16, 2026",
       "countries": [
         "South Africa"
       ],
@@ -45,109 +74,61 @@
       "outlets": 1,
       "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612150179.html"
+        "https://allafrica.com/stories/202612160163.html"
       ]
     },
     {
-      "headline": "Singapore police seize infrastructure believed to be linked to Akira ransomware group in international operation",
-      "countries": [
-        "Singapore"
-      ],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "There have been at least 37 cases involving Akira ransomware in Singapore since 2023, with losses of at least S$1.83 million (US$1.4 million), said the Singapore Police Force.",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/akira-ransomware-cybercrime-police-operation-infrastructure-6716701"
-      ]
-    },
-    {
-      "headline": "Nigeria: Nigeria Ranks As World's Second Deadliest Country As Jihadist Violence, Banditry Persist - Report",
-      "countries": [
-        "Nigeria"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Premium Times] Nigeria has been ranked the world's second deadliest country after Ukraine, with jihadist insurgencies, armed banditry and intercommunal clashes driving widespread violence, according to a new assessment by the Armed Conflict Location &#x26;amp; Event Data (ACLED) shared with PREMIUM",
-      "links": [
-        "https://allafrica.com/stories/202612140431.html"
-      ]
-    },
-    {
-      "headline": "The Lord Of The Rings: The Hunt For Gollum trailer shows return of Andy Serkis, Ian McKellen, Elijah Wood",
+      "headline": "Foster parents now have access to HealthHub for children's appointments; Parents Gateway to follow next year",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "The Lord Of The Rings: The Hunt For Gollum will be released in theatres on Dec 17, 2027.",
+      "summary": "The move is aimed at making it more convenient for foster parents to access digital services needed to care for their foster children, said the Ministry of Social and Family Development.",
       "links": [
-        "https://www.channelnewsasia.com/lifestyle/entertainment/lord-rings-hunt-gollum-trailer-6716681"
+        "https://www.channelnewsasia.com/singapore/foster-parent-children-healthhub-parents-gateway-access-6719376"
       ]
     },
     {
-      "headline": "South Africa: Celebrated South African Jurist, Judge Navi Pillay, Formally Receives Nobel Peace Prize",
-      "countries": [
-        "South Africa"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[SAnews.gov.za] South African jurist, Judge Navanethem 'Navi' Pillay, has formally received the 2026 Nobel Peace Prize at a ceremony held in Norway last week.",
-      "links": [
-        "https://allafrica.com/stories/202612150127.html"
-      ]
-    },
-    {
-      "headline": "BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going",
-      "countries": [
-        "Singapore"
-      ],
+      "headline": "Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says",
+      "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "From accessing your concert tickets and checking bag dimensions to knowing which water bottles and cameras are permitted, here's what ARMYs should take note of before BTS' shows.&nbsp;",
+      "summary": "A conviction could lead to her dismissal and disqualify her from holding public office in the future, potentially ending her presidential ambitions.",
       "links": [
-        "https://www.channelnewsasia.com/lifestyle/entertainment/bts-singapore-concerts-2026-guide-tickets-bags-prohibited-items-6716386"
+        "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711"
       ]
     },
     {
-      "headline": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+      "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
       "countries": [
-        "China"
+        "Australia"
       ],
       "regions": [
         "Americas"
       ],
       "outlets": 1,
-      "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
+      "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of",
       "links": [
-        "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+        "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
       ]
     },
     {
-      "headline": "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
-      "countries": [
-        "United States",
-        "Saudi Arabia",
-        "Israel"
-      ],
+      "headline": "Guinea Bissau: Guinea-Bissau's Military Regime Has Delayed Democracy Again - It's an Old Tactic",
+      "countries": [],
       "regions": [
-        "Middle East"
+        "Africa"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \n'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation \n\n    \n    \n\n          \n      \n      \n        Submitted by \nSean Mathews\n on \nMon, 12/14/2026 - 20:04\n\n        \n      \n    \n      \n    \n                Saudi Arabia has received few ass",
+      "summary": "[The Conversation Africa] Guinea-Bissau's 2025 coup leaders concluded their first year in power by extending their stay for at least another two.",
       "links": [
-        "https://www.middleeasteye.net/news/disappointment-saudi-arabia-wants-help-against-houthis-trump-presses-israel-normalisation"
+        "https://allafrica.com/stories/202612160067.html"
       ]
     },
     {
-      "headline": "'I miss playing football': Israel has destroyed childhood in Gaza and replaced it with survival",
+      "headline": "EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State",
       "countries": [
         "Israel"
       ],
@@ -155,26 +136,35 @@
         "Middle East"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \n'I miss playing football': Israel has destroyed childhood in Gaza and replaced it with survival\n\n    \n    \n\n        \n    \n                \n\n\n\nMany children in Gaza have stopped playing. Those who do now re-enact trauma through their play.\n\nThey build tents out of dirt and say: \u201cTh",
+      "summary": "\n\n  \n      \n      \nEU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State\n\n    \n    \n\n        \n    \n                EU High Representative for Foreign Affairs and Security Policy Kaja Kallas stated on Tuesday that Israeli settler violence and settlement expansi",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/i-miss-playing-football-israel-has-destroyed-childhood-gaza-and-replaced"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/eus-kallas-says-israeli-settlement-expansion-eroding-foundations-future"
       ]
     },
     {
-      "headline": "Germany says ICJ Rohingya genocide ruling undermines its bid to dismiss Israel arms sales case",
-      "countries": [
-        "Germany",
-        "Israel"
-      ],
+      "headline": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
+      "countries": [],
       "regions": [
-        "Middle East"
+        "Asia"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \nGermany says ICJ Rohingya genocide ruling undermines its bid to dismiss Israel arms sales case\n\n    \n    \n\n          \n      \n      \n        Submitted by \nSondos Asem\n on \nMon, 12/14/2026 - 14:03\n\n        \n      \n    \n      \n    \n                Berlin alleges landmark Myanmar judg",
+      "summary": "Passport details, email addresses and contact numbers may have been exposed after unauthorised access to a server operated by a third-party service provider, the Chan Brothers Group of Companies said.",
       "links": [
-        "https://www.middleeasteye.net/news/germany-says-rohingya-genocide-ruling-undermines-its-bid-dismiss-israel-arms-sales-case"
+        "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
+      ]
+    },
+    {
+      "headline": "US prosecutors refile child sex contact charges against \u2018West Wing\u2019 actor Timothy Busfield",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "New Mexico prosecutors have refiled charges accusing actor Timothy Busfield of criminal sexual contact with a child, months after a judge dismissed an indictment against him.\nThe actor, known for The West Wing, Field of Dreams and Thirtysomething, has repeatedly denied the allegations, which stem fr",
+      "links": [
+        "https://www.scmp.com/news/world/united-states-canada/article/3378265/us-prosecutors-refile-child-sex-contact-charges-against-west-wing-actor-timothy-busfield"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-15 (extractive mode)\n\n* Nigeria is world's second-deadliest conflict nation after Ukraine - report (BBC News, 2 outlets)\n* Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey (Latest News, 1 outlets)\n* South Africa: Firefighters Battle Blaze at Durban Shopping Centre - South African News Briefs - December 15, 2026 (AllAfrica News: Latest, 1 outlets)\n* Singapore police seize infrastructure believed to be linked to Akira ransomware group in international operation (Latest News, 1 outlets)\n* Nigeria: Nigeria Ranks As World's Second Deadliest Country As Jihadist Violence, Banditry Persist - Report (AllAfrica News: Latest, 1 outlets)\n* The Lord Of The Rings: The Hunt For Gollum trailer shows return of Andy Serkis, Ian McKellen, Elijah Wood (Latest News, 1 outlets)\n* South Africa: Celebrated South African Jurist, Judge Navi Pillay, Formally Receives Nobel Peace Prize (AllAfrica News: Latest, 1 outlets)\n* BTS in Singapore: Ticket advisories, bag restrictions, concert timings and what to know before going (Latest News, 1 outlets)\n* Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search (NPR Topics: World, 1 outlets)\n* 'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation (Section Feed, 1 outlets)\n* 'I miss playing football': Israel has destroyed childhood in Gaza and replaced it with survival (Section Feed, 1 outlets)\n* Germany says ICJ Rohingya genocide ruling undermines its bid to dismiss Israel arms sales case (Section Feed, 1 outlets)"
+  "narrative": "State of the World - 2026-12-16 (extractive mode)\n\n* South Africa's top court strikes down rape law in landmark ruling on consent (BBC News, 2 outlets)\n* Belgium confirms raids on houses linked to DR Congo president (BBC News, 2 outlets)\n* Turkey will 'quickly receive' F-35 warplanes, Trump says (Section Feed, 2 outlets)\n* Africa: 2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships (AllAfrica News: Latest, 1 outlets)\n* South Africa: Cachalia Raises Alarm Over Criminal Infiltration - South African News Briefs - December 16, 2026 (AllAfrica News: Latest, 1 outlets)\n* Foster parents now have access to HealthHub for children's appointments; Parents Gateway to follow next year (Latest News, 1 outlets)\n* Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says (Latest News, 1 outlets)\n* Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores (NPR Topics: World, 1 outlets)\n* Guinea Bissau: Guinea-Bissau's Military Regime Has Delayed Democracy Again - It's an Old Tactic (AllAfrica News: Latest, 1 outlets)\n* EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State (Section Feed, 1 outlets)\n* Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident (Latest News, 1 outlets)\n* US prosecutors refile child sex contact charges against \u2018West Wing\u2019 actor Timothy Busfield (News - South China Morning Post, 1 outlets)"
 }
