@@ -1,70 +1,72 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-16T07:02:06.908088+00:00",
-  "digest_words": 233,
+  "generated_at": "2026-12-17T07:01:52.464166+00:00",
+  "digest_words": 247,
   "clusters": [
     {
-      "headline": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "countries": [
-        "South Africa"
-      ],
-      "regions": [
-        "Africa",
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Belgium confirms raids on houses linked to DR Congo president",
+      "headline": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
       "countries": [],
       "regions": [
         "Africa",
         "Europe"
       ],
       "outlets": 2,
-      "summary": "Nine relatives of F\u00e9lix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "summary": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "Turkey will 'quickly receive' F-35 warplanes, Trump says",
+      "headline": "Five dead after eating anthrax-infected hippo meat in Kenya",
       "countries": [
-        "United States",
-        "Turkey"
+        "Kenya"
       ],
       "regions": [
-        "Middle East"
+        "Africa",
+        "Europe"
       ],
       "outlets": 2,
-      "summary": "\n\n  \n      \n      \nTurkey will 'quickly receive' F-35 warplanes, Trump says\n\n    \n    \n\n        \n    \n                Turkey&nbsp;will \u201cquickly\u201d receive \u201ca lot\u201d of&nbsp;F-35 warplanes,&nbsp;US&nbsp;President Donald Trump said on Tuesday, after confirming that Turkey no longer possessed a Russian air",
+      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-will-quickly-receive-f-35-warplanes-trump-says",
-        "https://www.middleeasteye.net/news/turkey-will-quickly-receive-f-35-warplanes-trump-says"
+        "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "Africa: 2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships",
+      "headline": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+      "countries": [
+        "Kenya"
+      ],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
+      "links": [
+        "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
+        "https://allafrica.com/stories/202612170138.html"
+      ]
+    },
+    {
+      "headline": "Trump vetoes Epstein Bill minutes before midnight deadline",
       "countries": [
         "United States"
       ],
       "regions": [
-        "Africa"
+        "Europe",
+        "Middle East"
       ],
-      "outlets": 1,
-      "summary": "[Corporate Council on Africa] Pailles, Mauritius -- $5.88 billion in agreements and commitments announced; C&#xf4;te d'Ivoire to host the 2027 Summit, marking the first in West Africa",
+      "outlets": 2,
+      "summary": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
       "links": [
-        "https://allafrica.com/stories/202612110437.html"
+        "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "South Africa: Cachalia Raises Alarm Over Criminal Infiltration - South African News Briefs - December 16, 2026",
+      "headline": "South Africa: Gauteng Health Warns Against Counterfeit Alcohol - South African News Briefs - December 17, 2026",
       "countries": [
         "South Africa"
       ],
@@ -74,97 +76,99 @@
       "outlets": 1,
       "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612160163.html"
+        "https://allafrica.com/stories/202612170137.html"
       ]
     },
     {
-      "headline": "Foster parents now have access to HealthHub for children's appointments; Parents Gateway to follow next year",
+      "headline": "Police officer in viral video about love scams is engaged, says his fiancee helps fans take pictures with him",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "The move is aimed at making it more convenient for foster parents to access digital services needed to care for their foster children, said the Ministry of Social and Family Development.",
+      "summary": "Benjamin Cheah tells 8days.sg about his proposal to veterinary nurse Vanessa Tan and how she feels about his female admirers.",
       "links": [
-        "https://www.channelnewsasia.com/singapore/foster-parent-children-healthhub-parents-gateway-access-6719376"
+        "https://www.channelnewsasia.com/lifestyle/living/policeman-benjamin-cheah-engaged-viral-love-scam-video-6721986"
       ]
     },
     {
-      "headline": "Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "A conviction could lead to her dismissal and disqualify her from holding public office in the future, potentially ending her presidential ambitions.",
-      "links": [
-        "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711"
-      ]
-    },
-    {
-      "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "headline": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ",
       "countries": [
-        "Australia"
+        "Ethiopia"
       ],
       "regions": [
-        "Americas"
+        "Africa"
       ],
       "outlets": 1,
-      "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of",
+      "summary": "[Addis Standard] Addis Abeba -- Ethiopia has five journalists imprisoned in connection with their work, including two women, placing the country among sub-Saharan Africa's leading jailers of journalists, according to a new report by the Committee to Protect Journalists (CPJ).",
       "links": [
-        "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
+        "https://allafrica.com/stories/202612170071.html"
       ]
     },
     {
-      "headline": "Guinea Bissau: Guinea-Bissau's Military Regime Has Delayed Democracy Again - It's an Old Tactic",
+      "headline": "South Africa: Mamelodi Sundowns Finish Runners-Up After Spirited Display in FIFA Intercontinental Cup Final",
+      "countries": [
+        "South Africa"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[CAF] African champions Mamelodi Sundowns brought their memorable FIFA Intercontinental Cup 2026 campaign to a close with a spirited performance against European champions Paris Saint-Germain, who defeated the South African side 2-0 in Wednesday's final at the Ahmad Bin Ali Stadium in Al Rayyan, Qat",
+      "links": [
+        "https://allafrica.com/stories/202612170060.html"
+      ]
+    },
+    {
+      "headline": "North-South Line rail reliability drops 20% in November, while Bukit Panjang LRT's doubles to new record",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "The overall MRT network\u2019s 12-month mean kilometres between failure rose slightly to 3.15 million train-km, staying above 3 million train-km for the third consecutive month.&nbsp;",
+      "links": [
+        "https://www.channelnewsasia.com/singapore/mrt-rail-reliability-november-2026-lta-6722331"
+      ]
+    },
+    {
+      "headline": "Africa: 16 Days of Activism Against Gender-Based Violence - African Development Bank Mobilises in Tunis",
       "countries": [],
       "regions": [
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[The Conversation Africa] Guinea-Bissau's 2025 coup leaders concluded their first year in power by extending their stay for at least another two.",
+      "summary": "[African Development Bank (AfDB)] \"There is no excuse.\" Under this slogan denouncing violence against women and girls, representatives of the African Development Bank Group joined staff from United Nations agencies, the Tunisian government, development partners, and civil society organisations for a",
       "links": [
-        "https://allafrica.com/stories/202612160067.html"
+        "https://allafrica.com/stories/202612170014.html"
       ]
     },
     {
-      "headline": "EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State",
-      "countries": [
-        "Israel"
-      ],
+      "headline": "Massad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report",
+      "countries": [],
       "regions": [
         "Middle East"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \nEU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State\n\n    \n    \n\n        \n    \n                EU High Representative for Foreign Affairs and Security Policy Kaja Kallas stated on Tuesday that Israeli settler violence and settlement expansi",
+      "summary": "\n\n  \n      \n      \nMassad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report \n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nWed, 12/16/2026 - 19:26\n\n        \n      \n    \n      \n    \n                Sale would come as part of effo",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/eus-kallas-says-israeli-settlement-expansion-eroding-foundations-future"
+        "https://www.middleeasteye.net/news/massad-boulos-floats-selling-6bn-military-transport-plans-libyas-divided-governments-report"
       ]
     },
     {
-      "headline": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
-      "countries": [],
+      "headline": "600 long-tailed macaques culled, 300 sterilised in recent years to manage population in Singapore",
+      "countries": [
+        "Singapore"
+      ],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "Passport details, email addresses and contact numbers may have been exposed after unauthorised access to a server operated by a third-party service provider, the Chan Brothers Group of Companies said.",
+      "summary": "Macaque troops in areas with frequent conflict with residents, such as Maju and Punggol, are usually targeted for sterilisation.",
       "links": [
-        "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566"
-      ]
-    },
-    {
-      "headline": "US prosecutors refile child sex contact charges against \u2018West Wing\u2019 actor Timothy Busfield",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "New Mexico prosecutors have refiled charges accusing actor Timothy Busfield of criminal sexual contact with a child, months after a judge dismissed an indictment against him.\nThe actor, known for The West Wing, Field of Dreams and Thirtysomething, has repeatedly denied the allegations, which stem fr",
-      "links": [
-        "https://www.scmp.com/news/world/united-states-canada/article/3378265/us-prosecutors-refile-child-sex-contact-charges-against-west-wing-actor-timothy-busfield"
+        "https://www.channelnewsasia.com/singapore/monkeys-macaques-sterilisation-culled-punggol-maju-6720191"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-16 (extractive mode)\n\n* South Africa's top court strikes down rape law in landmark ruling on consent (BBC News, 2 outlets)\n* Belgium confirms raids on houses linked to DR Congo president (BBC News, 2 outlets)\n* Turkey will 'quickly receive' F-35 warplanes, Trump says (Section Feed, 2 outlets)\n* Africa: 2026 U.S.-Africa Business Summit Concludes in Mauritius, Advancing Trade, Investment and Strategic Partnerships (AllAfrica News: Latest, 1 outlets)\n* South Africa: Cachalia Raises Alarm Over Criminal Infiltration - South African News Briefs - December 16, 2026 (AllAfrica News: Latest, 1 outlets)\n* Foster parents now have access to HealthHub for children's appointments; Parents Gateway to follow next year (Latest News, 1 outlets)\n* Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says (Latest News, 1 outlets)\n* Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores (NPR Topics: World, 1 outlets)\n* Guinea Bissau: Guinea-Bissau's Military Regime Has Delayed Democracy Again - It's an Old Tactic (AllAfrica News: Latest, 1 outlets)\n* EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State (Section Feed, 1 outlets)\n* Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident (Latest News, 1 outlets)\n* US prosecutors refile child sex contact charges against \u2018West Wing\u2019 actor Timothy Busfield (News - South China Morning Post, 1 outlets)"
+  "narrative": "State of the World - 2026-12-17 (extractive mode)\n\n* Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials (BBC News, 2 outlets)\n* Five dead after eating anthrax-infected hippo meat in Kenya (BBC News, 2 outlets)\n* Kenya: Anthrax-infected hippo meat kills 5, infects dozens (World | Deutsche Welle, 2 outlets)\n* Trump vetoes Epstein Bill minutes before midnight deadline (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* South Africa: Gauteng Health Warns Against Counterfeit Alcohol - South African News Briefs - December 17, 2026 (AllAfrica News: Latest, 1 outlets)\n* Police officer in viral video about love scams is engaged, says his fiancee helps fans take pictures with him (Latest News, 1 outlets)\n* Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ (AllAfrica News: Latest, 1 outlets)\n* South Africa: Mamelodi Sundowns Finish Runners-Up After Spirited Display in FIFA Intercontinental Cup Final (AllAfrica News: Latest, 1 outlets)\n* North-South Line rail reliability drops 20% in November, while Bukit Panjang LRT's doubles to new record (Latest News, 1 outlets)\n* Africa: 16 Days of Activism Against Gender-Based Violence - African Development Bank Mobilises in Tunis (AllAfrica News: Latest, 1 outlets)\n* Massad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report (Section Feed, 1 outlets)\n* 600 long-tailed macaques culled, 300 sterilised in recent years to manage population in Singapore (Latest News, 1 outlets)"
 }
