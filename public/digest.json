@@ -1,72 +1,122 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-17T07:01:52.464166+00:00",
-  "digest_words": 247,
+  "generated_at": "2026-12-18T07:02:07.508942+00:00",
+  "digest_words": 256,
   "clusters": [
     {
-      "headline": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "headline": "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says",
+      "countries": [
+        "Iran"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "\n\n  \n      \n      \nUS unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says\n\n    \n    \n\n        \n    \n                The&nbsp;US&nbsp;likely violated international law during Operation Epic Fury by relocating thousands of its forces in the Gulf to densely populated areas, putt",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/us-unlawfully-hid-troops-gulf-hotels-offices-during-iran-war-amnesty",
+        "https://www.middleeasteye.net/news/us-unlawfully-hid-troops-gulf-hotels-offices-during-iran-war-amnesty-report"
+      ]
+    },
+    {
+      "headline": "Five countries first to receive cash from UN loss and damage climate fund",
       "countries": [],
       "regions": [
         "Africa",
         "Europe"
       ],
       "outlets": 2,
-      "summary": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter.",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "headline": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
       "countries": [
-        "Kenya"
+        "China"
       ],
       "regions": [
-        "Africa",
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-      "countries": [
-        "Kenya"
-      ],
-      "regions": [
-        "Africa",
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
-      "links": [
-        "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
-        "https://allafrica.com/stories/202612170138.html"
-      ]
-    },
-    {
-      "headline": "Trump vetoes Epstein Bill minutes before midnight deadline",
-      "countries": [
-        "United States"
-      ],
-      "regions": [
-        "Europe",
         "Middle East"
       ],
       "outlets": 2,
-      "summary": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
+      "summary": "\n\n  \n      \n      \nChina sought safe transit from Houthis for Red Sea oil shipments: Report\n\n    \n    \n\n        \n    \n                China&nbsp;has paid the Houthis for safe transit through the Red Sea by promising not to disrupt shipments of dual-use technology that the Houthis use to construct ba",
       "links": [
-        "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/china-sought-safe-transit-houthis-red-sea-oil-shipments-report",
+        "https://www.middleeasteye.net/news/china-sought-safe-transit-red-sea-oil-shipments-houthis-report"
       ]
     },
     {
-      "headline": "South Africa: Gauteng Health Warns Against Counterfeit Alcohol - South African News Briefs - December 17, 2026",
+      "headline": "South Africa: South African Refugees in US Live Between Hope and Regret",
+      "countries": [
+        "South Africa"
+      ],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "[DW] The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.",
+      "links": [
+        "https://allafrica.com/stories/202612180128.html",
+        "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf"
+      ]
+    },
+    {
+      "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "countries": [],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Congo-Kinshasa: WHO Director-General Returns to the Democratic Republic of the Congo to Stress Need for Peace to Support the Fight Against Ebola",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[WHO] The Director-General of the World Health Organization (WHO), Dr Tedros Adhanom Ghebreyesus, has arrived in the Democratic Republic of the Congo (DRC) for his third official visit to the country since the declaration, in May 2026, of the Ebola disease outbreak caused by the Bundibugyo virus.",
+      "links": [
+        "https://allafrica.com/stories/202612180078.html"
+      ]
+    },
+    {
+      "headline": "Africa: Rome Process/Mattei Plan Financing Facility Backs 11 New Projects to Boost Climate Resilience and Infrastructure in Africa",
+      "countries": [
+        "Italy"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[African Development Bank (AfDB)] The Rome Process/Mattei Plan Financing Facility (RPFF), administered by the African Development Bank Group, has approved 11 new energy, transport and water projects for 2027, expanding climate-resilient infrastructure and development opportunities across Africa.",
+      "links": [
+        "https://allafrica.com/stories/202612170006.html"
+      ]
+    },
+    {
+      "headline": "Tanzania: Tanzania's Exams Council Did Not Issue Notice On Changing Pupils' Names As Social Media Posts Claim",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Africa Check] IN SHORT: A notice circulating on Facebook claims that Tanzania's examinations council has announced fees and procedures for correcting or changing pupils' names in its registration systems. The council dismissed the notice as fake.",
+      "links": [
+        "https://allafrica.com/stories/202612170243.html"
+      ]
+    },
+    {
+      "headline": "South Africa: ConCourt to Clarify ANC Candidates List Ruling - South African News Briefs - December 18, 2026",
       "countries": [
         "South Africa"
       ],
@@ -76,87 +126,37 @@
       "outlets": 1,
       "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612170137.html"
+        "https://allafrica.com/stories/202612180132.html"
       ]
     },
     {
-      "headline": "Police officer in viral video about love scams is engaged, says his fiancee helps fans take pictures with him",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Benjamin Cheah tells 8days.sg about his proposal to veterinary nurse Vanessa Tan and how she feels about his female admirers.",
-      "links": [
-        "https://www.channelnewsasia.com/lifestyle/living/policeman-benjamin-cheah-engaged-viral-love-scam-video-6721986"
-      ]
-    },
-    {
-      "headline": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ",
+      "headline": "Nigeria: Blackout Continues As National Grid Collapses Again Within 24 Hours, Generation Drops to Zero",
       "countries": [
-        "Ethiopia"
+        "Nigeria"
       ],
       "regions": [
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[Addis Standard] Addis Abeba -- Ethiopia has five journalists imprisoned in connection with their work, including two women, placing the country among sub-Saharan Africa's leading jailers of journalists, according to a new report by the Committee to Protect Journalists (CPJ).",
+      "summary": "[Leadership] Nigeria's national electricity grid has collapsed for the second time in slightly over 24 hours, throwing parts of the country into another blackout.",
       "links": [
-        "https://allafrica.com/stories/202612170071.html"
+        "https://allafrica.com/stories/202612180086.html"
       ]
     },
     {
-      "headline": "South Africa: Mamelodi Sundowns Finish Runners-Up After Spirited Display in FIFA Intercontinental Cup Final",
-      "countries": [
-        "South Africa"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[CAF] African champions Mamelodi Sundowns brought their memorable FIFA Intercontinental Cup 2026 campaign to a close with a spirited performance against European champions Paris Saint-Germain, who defeated the South African side 2-0 in Wednesday's final at the Ahmad Bin Ali Stadium in Al Rayyan, Qat",
-      "links": [
-        "https://allafrica.com/stories/202612170060.html"
-      ]
-    },
-    {
-      "headline": "North-South Line rail reliability drops 20% in November, while Bukit Panjang LRT's doubles to new record",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "The overall MRT network\u2019s 12-month mean kilometres between failure rose slightly to 3.15 million train-km, staying above 3 million train-km for the third consecutive month.&nbsp;",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/mrt-rail-reliability-november-2026-lta-6722331"
-      ]
-    },
-    {
-      "headline": "Africa: 16 Days of Activism Against Gender-Based Violence - African Development Bank Mobilises in Tunis",
+      "headline": "Congo-Kinshasa: Confidential Reports Show Radiation Levels Above Public Limits Near DR Congo Mines",
       "countries": [],
       "regions": [
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[African Development Bank (AfDB)] \"There is no excuse.\" Under this slogan denouncing violence against women and girls, representatives of the African Development Bank Group joined staff from United Nations agencies, the Tunisian government, development partners, and civil society organisations for a",
+      "summary": "[RFI] Democratic Republic of the Congo - In the DRC, several hundred people living near cobalt mines in Haut-Katanga and Lualaba are exposed to radioactivity, sometimes well beyond the public exposure limits, without being informed of the dangers. RFI and Lighthouse Reports have gained access to con",
       "links": [
-        "https://allafrica.com/stories/202612170014.html"
+        "https://allafrica.com/stories/202612170152.html"
       ]
     },
     {
-      "headline": "Massad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report",
-      "countries": [],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 1,
-      "summary": "\n\n  \n      \n      \nMassad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report \n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nWed, 12/16/2026 - 19:26\n\n        \n      \n    \n      \n    \n                Sale would come as part of effo",
-      "links": [
-        "https://www.middleeasteye.net/news/massad-boulos-floats-selling-6bn-military-transport-plans-libyas-divided-governments-report"
-      ]
-    },
-    {
-      "headline": "600 long-tailed macaques culled, 300 sterilised in recent years to manage population in Singapore",
+      "headline": "From SM Lee's Instagram to Wok Hey, Singapore social media admins join in the BTS concert fever",
       "countries": [
         "Singapore"
       ],
@@ -164,11 +164,11 @@
         "Asia"
       ],
       "outlets": 1,
-      "summary": "Macaque troops in areas with frequent conflict with residents, such as Maju and Punggol, are usually targeted for sterilisation.",
+      "summary": "Several social media admins amused ARMYs with their online banter as k-pop stars BTS kicked off their four-night concert run on Thursday (Dec 17).&nbsp;",
       "links": [
-        "https://www.channelnewsasia.com/singapore/monkeys-macaques-sterilisation-culled-punggol-maju-6720191"
+        "https://www.channelnewsasia.com/lifestyle/entertainment/bts-singapore-concert-social-media-admins-instagram-6724816"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-17 (extractive mode)\n\n* Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials (BBC News, 2 outlets)\n* Five dead after eating anthrax-infected hippo meat in Kenya (BBC News, 2 outlets)\n* Kenya: Anthrax-infected hippo meat kills 5, infects dozens (World | Deutsche Welle, 2 outlets)\n* Trump vetoes Epstein Bill minutes before midnight deadline (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* South Africa: Gauteng Health Warns Against Counterfeit Alcohol - South African News Briefs - December 17, 2026 (AllAfrica News: Latest, 1 outlets)\n* Police officer in viral video about love scams is engaged, says his fiancee helps fans take pictures with him (Latest News, 1 outlets)\n* Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ (AllAfrica News: Latest, 1 outlets)\n* South Africa: Mamelodi Sundowns Finish Runners-Up After Spirited Display in FIFA Intercontinental Cup Final (AllAfrica News: Latest, 1 outlets)\n* North-South Line rail reliability drops 20% in November, while Bukit Panjang LRT's doubles to new record (Latest News, 1 outlets)\n* Africa: 16 Days of Activism Against Gender-Based Violence - African Development Bank Mobilises in Tunis (AllAfrica News: Latest, 1 outlets)\n* Massad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report (Section Feed, 1 outlets)\n* 600 long-tailed macaques culled, 300 sterilised in recent years to manage population in Singapore (Latest News, 1 outlets)"
+  "narrative": "State of the World - 2026-12-18 (extractive mode)\n\n* US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says (Section Feed, 2 outlets)\n* Five countries first to receive cash from UN loss and damage climate fund (BBC News, 2 outlets)\n* China sought safe transit from Houthis for Red Sea oil shipments: Report (Section Feed, 2 outlets)\n* South Africa: South African Refugees in US Live Between Hope and Regret (AllAfrica News: Latest, 2 outlets)\n* Seven missing after fire breaks out on tanker off Djibouti's coast (BBC News, 2 outlets)\n* Congo-Kinshasa: WHO Director-General Returns to the Democratic Republic of the Congo to Stress Need for Peace to Support the Fight Against Ebola (AllAfrica News: Latest, 1 outlets)\n* Africa: Rome Process/Mattei Plan Financing Facility Backs 11 New Projects to Boost Climate Resilience and Infrastructure in Africa (AllAfrica News: Latest, 1 outlets)\n* Tanzania: Tanzania's Exams Council Did Not Issue Notice On Changing Pupils' Names As Social Media Posts Claim (AllAfrica News: Latest, 1 outlets)\n* South Africa: ConCourt to Clarify ANC Candidates List Ruling - South African News Briefs - December 18, 2026 (AllAfrica News: Latest, 1 outlets)\n* Nigeria: Blackout Continues As National Grid Collapses Again Within 24 Hours, Generation Drops to Zero (AllAfrica News: Latest, 1 outlets)\n* Congo-Kinshasa: Confidential Reports Show Radiation Levels Above Public Limits Near DR Congo Mines (AllAfrica News: Latest, 1 outlets)\n* From SM Lee's Instagram to Wok Hey, Singapore social media admins join in the BTS concert fever (Latest News, 1 outlets)"
 }
