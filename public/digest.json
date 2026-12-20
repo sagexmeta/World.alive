@@ -1,19 +1,36 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-19T07:02:07.816980+00:00",
-  "digest_words": 255,
+  "generated_at": "2026-12-20T07:01:47.004816+00:00",
+  "digest_words": 240,
   "clusters": [
     {
-      "headline": "Curtains effectively drawn on Nusseibeh's UN bid for now as members plan caretaker",
-      "countries": [],
+      "headline": "Iran bans sale of GTA 6 over violence and nudity, gaming regulator says",
+      "countries": [
+        "Iran"
+      ],
       "regions": [
+        "Asia",
         "Middle East"
       ],
       "outlets": 2,
-      "summary": "\n\n  \n      \n      \nCurtains effectively drawn on Nusseibeh's UN bid for now as members plan caretaker\n\n    \n    \n\n        \n    \n                Curtains have effectively been drawn, for now, on Emirati diplomat Lana Nusseibeh's bid to become United Nations secretary general, after Security Council m",
+      "summary": "\n\n  \n      \n      \nIran bans sale of GTA 6 over violence and nudity, gaming regulator says\n\n    \n    \n\n        \n    \n                Iranian judicial authorities have banned the release and distribution of the latest instalment of Grand Theft Auto (GTA VI) over content including violence and nudity,",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/curtains-effectively-drawn-nusseibehs-un-bid-now-members-plan-caretaker",
-        "https://www.middleeasteye.net/news/curtains-effectively-drawn-nusseibehs-un-bid-now-members-plan-caretaker"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/iran-bans-sale-gta-6-over-violence-and-nudity-gaming-regulator-says",
+        "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771"
+      ]
+    },
+    {
+      "headline": "US says thousands of Somali refugees could be deported",
+      "countries": [],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
@@ -43,30 +60,6 @@
       ]
     },
     {
-      "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "countries": [],
-      "regions": [
-        "Europe"
-      ],
-      "outlets": 1,
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Africa: UMDF Oversight Committee Meets in Brussels to Accelerate Investment Readiness for African Cities",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[African Development Bank (AfDB)] The Urban and Municipal Development Fund (UMDF), managed by the African Development Bank, reported a 41% increase in cumulative commitments in 2026, along with an expanded portfolio and growing mobilisation of investment for African cities.",
-      "links": [
-        "https://allafrica.com/stories/202612170022.html"
-      ]
-    },
-    {
       "headline": "Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth",
       "countries": [],
       "regions": [
@@ -93,7 +86,7 @@
       ]
     },
     {
-      "headline": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
+      "headline": "One building, one cocktail at a time: The Singaporean father and son taking their creativity abroad",
       "countries": [
         "Singapore"
       ],
@@ -101,66 +94,77 @@
         "Asia"
       ],
       "outlets": 1,
-      "summary": "MoneyMax is investigating whether personal data was accessed, while Beyond The Vines said customer data was compromised in a security incident involving a third-party service provider.",
+      "summary": "Architect Sim Boon Yang and his son Aidan Sim, bar manager at Prada\u2019s Mi Shang in Shanghai, share more than a taste for adventure. Despite their very different professions, both believe that creativity thrives within limitations.",
       "links": [
-        "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
+        "https://www.channelnewsasia.com/luxury/people/sim-boon-yang-aidan-sim-architect-bartender-6719746"
       ]
     },
     {
-      "headline": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
+      "headline": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
       "countries": [
-        "Kenya"
+        "Israel"
       ],
       "regions": [
-        "Africa"
+        "Middle East"
       ],
       "outlets": 1,
-      "summary": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
+      "summary": "\n\n  \n      \n      \n'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale \n\n    \n    \n\n        \n    \n                Pro-Israel incoming US House Speaker Hakeem Jeffries has joined the senior Democratic lawmakers opposed to the Trump administration\u2019s sale ",
       "links": [
-        "https://allafrica.com/stories/202612180310.html"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/devastation-gaza-cant-be-allowed-occur-again-hakeem-jeffries-opposes"
       ]
     },
     {
-      "headline": "From missile subs to Pacific defence: how Japan\u2019s military overhaul could challenge China",
-      "countries": [
-        "China",
-        "Japan"
-      ],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Japan has overhauled its security and defence strategies a year ahead of schedule in a shift set to further escalate tensions with China.\nThe revision of the 2022 blueprint \u2013 not expected until the end of 2027 \u2013 pushes for more survivable strike capabilities, greater use of uncrewed systems and the ",
-      "links": [
-        "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china"
-      ]
-    },
-    {
-      "headline": "Singapore unveils first of 20 F-35 fighter jets in US, aircrew training to begin in 2027",
-      "countries": [
-        "Singapore"
-      ],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "The F-35B, together with the F-35A and F-15SG fighter jets, will form the Republic of Singapore Air Force's future fighter fleet.",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/singapore-rsaf-f35b-fighter-jet-rollout-6726561"
-      ]
-    },
-    {
-      "headline": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
+      "headline": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
       "countries": [],
       "regions": [
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[RFI] Rwanda expects to receive the first group of rejected asylum seekers by mid-2027 under a deportation deal with five European countries. Germany, Denmark, Austria, Greece and the Netherlands announced the agreement in November.",
+      "summary": "[SADC] The Southern African Development Community Administrative Tribunal (SADCAT) marked a significant milestone with a Retirement and Swearing-in Ceremony held at the Industrial Court in Gaborone, Botswana, on 30 November 2026. The event honoured six outgoing Justices for their distinguished servi",
       "links": [
-        "https://allafrica.com/stories/202612180397.html"
+        "https://allafrica.com/stories/202612010304.html"
+      ]
+    },
+    {
+      "headline": "Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned",
+      "countries": [],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 1,
+      "summary": "\n\n  \n      \n      \nHezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned \n\n    \n    \n\n        \n    \n                Hezbollah supporters are set to hold an unprecedented show of force in central Beirut on Sunday, part of nearly three weeks of protests against ",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm"
+      ]
+    },
+    {
+      "headline": "Twenty-nine police officers wounded as protests against new Israeli government turn violent",
+      "countries": [
+        "Israel"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Police arrested more than 20 rioters, while protesters blocked highways and rail lines, threw rocks, fired pyrotechnics, set fires and burned tyres.",
+      "links": [
+        "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641"
+      ]
+    },
+    {
+      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "countries": [
+        "Israel"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "outlets": 1,
+      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "links": [
+        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-19 (extractive mode)\n\n* Curtains effectively drawn on Nusseibeh's UN bid for now as members plan caretaker (Section Feed, 2 outlets)\n* Mozambique: Former Interior Minister Tells Court He Did Not Know Police Were Using Real Bullets Against Demonstrators (AllAfrica News: Latest, 1 outlets)\n* Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer? (AllAfrica News: Latest, 1 outlets)\n* 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony (BBC News, 1 outlets)\n* Africa: UMDF Oversight Committee Meets in Brussels to Accelerate Investment Readiness for African Cities (AllAfrica News: Latest, 1 outlets)\n* Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth (AllAfrica News: Latest, 1 outlets)\n* Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit (AllAfrica News: Latest, 1 outlets)\n* MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents (Latest News, 1 outlets)\n* Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab (AllAfrica News: Latest, 1 outlets)\n* From missile subs to Pacific defence: how Japan\u2019s military overhaul could challenge China (News - South China Morning Post, 1 outlets)\n* Singapore unveils first of 20 F-35 fighter jets in US, aircrew training to begin in 2027 (Latest News, 1 outlets)\n* Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027 (AllAfrica News: Latest, 1 outlets)"
+  "narrative": "State of the World - 2026-12-20 (extractive mode)\n\n* Iran bans sale of GTA 6 over violence and nudity, gaming regulator says (Section Feed, 2 outlets)\n* US says thousands of Somali refugees could be deported (BBC News, 2 outlets)\n* Mozambique: Former Interior Minister Tells Court He Did Not Know Police Were Using Real Bullets Against Demonstrators (AllAfrica News: Latest, 1 outlets)\n* Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer? (AllAfrica News: Latest, 1 outlets)\n* Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth (AllAfrica News: Latest, 1 outlets)\n* Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit (AllAfrica News: Latest, 1 outlets)\n* One building, one cocktail at a time: The Singaporean father and son taking their creativity abroad (Latest News, 1 outlets)\n* 'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale (Section Feed, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned (Section Feed, 1 outlets)\n* Twenty-nine police officers wounded as protests against new Israeli government turn violent (Latest News, 1 outlets)\n* Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office (NPR Topics: World, 1 outlets)"
 }
