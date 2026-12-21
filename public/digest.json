@@ -1,106 +1,82 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-20T07:01:47.004816+00:00",
-  "digest_words": 240,
+  "generated_at": "2026-12-21T07:02:11.638433+00:00",
+  "digest_words": 255,
   "clusters": [
     {
-      "headline": "Iran bans sale of GTA 6 over violence and nudity, gaming regulator says",
+      "headline": "South Africa: Three Held After Teen Initiate Dies in Free State - South African News Briefs - December 21, 2026",
       "countries": [
-        "Iran"
-      ],
-      "regions": [
-        "Asia",
-        "Middle East"
-      ],
-      "outlets": 2,
-      "summary": "\n\n  \n      \n      \nIran bans sale of GTA 6 over violence and nudity, gaming regulator says\n\n    \n    \n\n        \n    \n                Iranian judicial authorities have banned the release and distribution of the latest instalment of Grand Theft Auto (GTA VI) over content including violence and nudity,",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/iran-bans-sale-gta-6-over-violence-and-nudity-gaming-regulator-says",
-        "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771"
-      ]
-    },
-    {
-      "headline": "US says thousands of Somali refugees could be deported",
-      "countries": [],
-      "regions": [
-        "Africa",
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Mozambique: Former Interior Minister Tells Court He Did Not Know Police Were Using Real Bullets Against Demonstrators",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Mozambique News Reports And Clippings] Pascoal Ronda, who was Interior Minister during the post elections demonstrations and thus in charge of the police, was a witness Tuesday (15 Dec) in the Supreme Court treason trial of Venancio Mondlane.",
-      "links": [
-        "https://allafrica.com/stories/202612180396.html"
-      ]
-    },
-    {
-      "headline": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
-      "countries": [
-        "Ethiopia"
+        "South Africa"
       ],
       "regions": [
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who conducted the alleged airstrikes in Baidoa and Buurhakaba, what happened to civilians, and who should be held",
+      "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612180292.html"
+        "https://allafrica.com/stories/202612210161.html"
       ]
     },
     {
-      "headline": "Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[allAfrica] With economic growth reaching 6.3 percent and inflation remaining contained, the East African nation is seeking to transform its economic resilience into industrial expansion, job creation and greater financial independence.",
-      "links": [
-        "https://allafrica.com/stories/202612180472.html"
-      ]
-    },
-    {
-      "headline": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
+      "headline": "Rebecca Lim flew helper\u2019s daughter in from the Philippines and treated the pair to a BTS concert in Singapore",
       "countries": [
-        "United States"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[State Department] From December 6 to 9, more than 2,600 U.S. and African public- and private-sector leaders gathered in Port Louis, Mauritius, for the 18th U.S.-Africa Business Summit, co-hosted by the Corporate Council on Africa and the Government of Mauritius. The Summit drew four heads of state,",
-      "links": [
-        "https://allafrica.com/stories/202612180442.html"
-      ]
-    },
-    {
-      "headline": "One building, one cocktail at a time: The Singaporean father and son taking their creativity abroad",
-      "countries": [
+        "Philippines",
         "Singapore"
       ],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "Architect Sim Boon Yang and his son Aidan Sim, bar manager at Prada\u2019s Mi Shang in Shanghai, share more than a taste for adventure. Despite their very different professions, both believe that creativity thrives within limitations.",
+      "summary": "It was the actress' way of showing her appreciation for her helper, who has cared for her family for six years.",
       "links": [
-        "https://www.channelnewsasia.com/luxury/people/sim-boon-yang-aidan-sim-architect-bartender-6719746"
+        "https://www.channelnewsasia.com/lifestyle/entertainment/rebecca-lim-treats-helper-bts-concert-6728791"
       ]
     },
     {
-      "headline": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
+      "headline": "Nigeria: First Lady, Oluremi Tinubu Defends Fuel Subsidy Removal Says Move Earned Nigeria Global Recognition",
+      "countries": [
+        "Nigeria"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[This Day] Wife of the President, Senator Oluremi Tinubu on Sunday rose in stout defence of the fuel subsidy removed by her husband, President Bola Tinubu, on his inauguration on May 29, 2023.",
+      "links": [
+        "https://allafrica.com/stories/202612210063.html"
+      ]
+    },
+    {
+      "headline": "\u2018Massacre them all\u2019: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+      "countries": [
+        "France",
+        "Israel"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 1,
+      "summary": "\n\n  \n      \n      \n\u2018Massacre them all\u2019: French pupils from Jewish schools sent to help Israeli army during Gaza genocide\n\n    \n    \n\n        \n    \n                French Education Minister Edouard Geffray announced an inquiry after an investigation by the media outlet Disclose revealed that private ",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/massacre-them-all-french-pupils-jewish-schools-sent-help-israeli-army"
+      ]
+    },
+    {
+      "headline": "Nigeria: EFCC Goes to Supreme Court Over Order Directing Unfreezing of Aisha Achimugu's Bank Accounts",
+      "countries": [
+        "Nigeria"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[This Day] Abuja -- The Economic and Financial Crimes Commission (EFCC), has disclosed that it has approached the Supreme Court to challenge the orders of the Court of Appeal directing the commission to unfreeze the bank accounts related to Aisha Achimugu.",
+      "links": [
+        "https://allafrica.com/stories/202612210066.html"
+      ]
+    },
+    {
+      "headline": "New Israeli government pushes for mandatory three-year military service amid shortage of soldiers",
       "countries": [
         "Israel"
       ],
@@ -108,9 +84,21 @@
         "Middle East"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \n'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale \n\n    \n    \n\n        \n    \n                Pro-Israel incoming US House Speaker Hakeem Jeffries has joined the senior Democratic lawmakers opposed to the Trump administration\u2019s sale ",
+      "summary": "\n\n  \n      \n      \nNew Israeli government pushes for mandatory three-year military service amid shortage of soldiers\n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nSun, 12/20/2026 - 12:31\n\n        \n      \n    \n      \n    \n                Eisenkot acknowledges severe milita",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/devastation-gaza-cant-be-allowed-occur-again-hakeem-jeffries-opposes"
+        "https://www.middleeasteye.net/news/israel-pushes-mandatory-three-year-military-service-after-reported-shortage-soldiers"
+      ]
+    },
+    {
+      "headline": "Frankie Valli, Four Seasons leader with enduring falsetto and Jersey Boys inspiration, dies at 92",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "He died at home, surrounded by relatives and close friends, his family said in a statement posted to social media.",
+      "links": [
+        "https://www.channelnewsasia.com/lifestyle/entertainment/frankie-valli-four-seasons-dead-6728996"
       ]
     },
     {
@@ -126,45 +114,56 @@
       ]
     },
     {
-      "headline": "Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned",
+      "headline": "Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack",
       "countries": [],
       "regions": [
         "Middle East"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \nHezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned \n\n    \n    \n\n        \n    \n                Hezbollah supporters are set to hold an unprecedented show of force in central Beirut on Sunday, part of nearly three weeks of protests against ",
+      "summary": "\n\n  \n      \n      \nJewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack\n\n    \n    \n\n          \n      \n      \n        Submitted by \nElis Gjevori\n on \nSun, 12/20/2026 - 22:22\n\n        \n      \n    \n      \n    \n                Settlers set fire to a Palestinian ",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm"
+        "https://www.middleeasteye.net/news/jewish-settlers-wound-five-palestinians-including-11-year-old-boy-latest-west-bank-attack"
       ]
     },
     {
-      "headline": "Twenty-nine police officers wounded as protests against new Israeli government turn violent",
-      "countries": [
-        "Israel"
-      ],
+      "headline": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+      "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "Police arrested more than 20 rioters, while protesters blocked highways and rail lines, threw rocks, fired pyrotechnics, set fires and burned tyres.",
+      "summary": "",
       "links": [
-        "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641"
+        "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076"
       ]
     },
     {
-      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "headline": "Sudan: 51 Held in Sudan Prison On Political Charges for Nearly Three Years - Emergency Lawyers",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Dabanga] White Nile State -- The Emergency Lawyers group says 51 people have been held in El Houtiya prison in White Nile state for nearly three years over what it says are politically motivated accusations, without their cases being resolved. The group describes the detention conditions as 'tragic",
+      "links": [
+        "https://allafrica.com/stories/202612210058.html"
+      ]
+    },
+    {
+      "headline": "France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza",
       "countries": [
+        "France",
         "Israel"
       ],
       "regions": [
-        "Americas"
+        "Middle East"
       ],
       "outlets": 1,
-      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "summary": "\n\n  \n      \n      \nFrance talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza\n\n    \n    \n\n          \n      \n      \n        Submitted by \nElis Gjevori\n on \nSun, 12/20/2026 - 20:39\n\n        \n      \n    \n      \n    \n                Barrot hails France\u2019s \u2018unique bond\u2019 ",
       "links": [
-        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+        "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-20 (extractive mode)\n\n* Iran bans sale of GTA 6 over violence and nudity, gaming regulator says (Section Feed, 2 outlets)\n* US says thousands of Somali refugees could be deported (BBC News, 2 outlets)\n* Mozambique: Former Interior Minister Tells Court He Did Not Know Police Were Using Real Bullets Against Demonstrators (AllAfrica News: Latest, 1 outlets)\n* Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer? (AllAfrica News: Latest, 1 outlets)\n* Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth (AllAfrica News: Latest, 1 outlets)\n* Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit (AllAfrica News: Latest, 1 outlets)\n* One building, one cocktail at a time: The Singaporean father and son taking their creativity abroad (Latest News, 1 outlets)\n* 'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale (Section Feed, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned (Section Feed, 1 outlets)\n* Twenty-nine police officers wounded as protests against new Israeli government turn violent (Latest News, 1 outlets)\n* Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office (NPR Topics: World, 1 outlets)"
+  "narrative": "State of the World - 2026-12-21 (extractive mode)\n\n* South Africa: Three Held After Teen Initiate Dies in Free State - South African News Briefs - December 21, 2026 (AllAfrica News: Latest, 1 outlets)\n* Rebecca Lim flew helper\u2019s daughter in from the Philippines and treated the pair to a BTS concert in Singapore (Latest News, 1 outlets)\n* Nigeria: First Lady, Oluremi Tinubu Defends Fuel Subsidy Removal Says Move Earned Nigeria Global Recognition (AllAfrica News: Latest, 1 outlets)\n* \u2018Massacre them all\u2019: French pupils from Jewish schools sent to help Israeli army during Gaza genocide (Section Feed, 1 outlets)\n* Nigeria: EFCC Goes to Supreme Court Over Order Directing Unfreezing of Aisha Achimugu's Bank Accounts (AllAfrica News: Latest, 1 outlets)\n* New Israeli government pushes for mandatory three-year military service amid shortage of soldiers (Section Feed, 1 outlets)\n* Frankie Valli, Four Seasons leader with enduring falsetto and Jersey Boys inspiration, dies at 92 (Latest News, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack (Section Feed, 1 outlets)\n* Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports (Latest News, 1 outlets)\n* Sudan: 51 Held in Sudan Prison On Political Charges for Nearly Three Years - Emergency Lawyers (AllAfrica News: Latest, 1 outlets)\n* France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza (Section Feed, 1 outlets)"
 }
