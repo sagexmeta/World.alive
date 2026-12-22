@@ -1,10 +1,35 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-21T07:02:11.638433+00:00",
-  "digest_words": 255,
+  "generated_at": "2026-12-22T07:01:56.560737+00:00",
+  "digest_words": 269,
   "clusters": [
     {
-      "headline": "South Africa: Three Held After Teen Initiate Dies in Free State - South African News Briefs - December 21, 2026",
+      "headline": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+      "countries": [],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "\n\n  \n      \n      \nHouthi weapons network runs through Djibouti, Red Sea country with US naval base: Report\n\n    \n    \n\n        \n    \n                \n\nA company linked to the family of Djibouti's ruler has been helping supply&nbsp;Yemen's&nbsp;Houthis with detonators, bomb-making chemicals and expl",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-weapons-network-runs-through-djibouti-red-sea-country-us-naval",
+        "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report"
+      ]
+    },
+    {
+      "headline": "Africa: Africa CDC and Who High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Africa CDC] Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026",
+      "links": [
+        "https://allafrica.com/stories/202612220006.html"
+      ]
+    },
+    {
+      "headline": "South Africa: Gauteng Steps Up Drive to Address Medicine Shortages - South African News Briefs - December 22, 2026",
       "countries": [
         "South Africa"
       ],
@@ -14,26 +39,50 @@
       "outlets": 1,
       "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612210161.html"
+        "https://allafrica.com/stories/202612220092.html"
       ]
     },
     {
-      "headline": "Rebecca Lim flew helper\u2019s daughter in from the Philippines and treated the pair to a BTS concert in Singapore",
+      "headline": "Famous Tokyo tonkatsu chain Maisen, where chefs must pass a pork cutlet test, coming to Singapore in January 2027",
       "countries": [
-        "Philippines",
+        "Japan",
         "Singapore"
       ],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "It was the actress' way of showing her appreciation for her helper, who has cared for her family for six years.",
+      "summary": "Fail the test and you can\u2019t cook its tonkatsu. Even the Singapore outlet\u2019s head chef underwent a month of training in Tokyo to earn his certification.",
       "links": [
-        "https://www.channelnewsasia.com/lifestyle/entertainment/rebecca-lim-treats-helper-bts-concert-6728791"
+        "https://www.channelnewsasia.com/lifestyle/dining/famous-tokyo-tonkatsu-chain-singapore-6731141"
       ]
     },
     {
-      "headline": "Nigeria: First Lady, Oluremi Tinubu Defends Fuel Subsidy Removal Says Move Earned Nigeria Global Recognition",
+      "headline": "Sudan: Sudan's People 'Cannot Afford Another Year of War', UN Deputy Relief Chief Tells Security Council",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[OCHA] Briefing to the Security Council on the humanitarian situation in Sudan by Mohamed Yahya, UN Assistant Secretary-General for Humanitarian Affairs, on behalf of Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator",
+      "links": [
+        "https://allafrica.com/stories/202612220077.html"
+      ]
+    },
+    {
+      "headline": "Congo-Kinshasa: TV5 Monde Suspended By DR Congo Media Regulatory Body Over Reports On President's Family",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[CPJ] Kinshasa -- The Committee to Protect Journalists calls on the Democratic Republic of the Congo's (DRC) media regulator, the Superior Council for Audiovisual and Communication (CSAC), to immediately lift the suspension on French broadcaster TV5 Monde.",
+      "links": [
+        "https://allafrica.com/stories/202612220038.html"
+      ]
+    },
+    {
+      "headline": "Nigeria: Nigeria Shuts Borders With Niger Over Suspected Terrorists' Exploitation of Migrant Influx",
       "countries": [
         "Nigeria"
       ],
@@ -41,129 +90,75 @@
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[This Day] Wife of the President, Senator Oluremi Tinubu on Sunday rose in stout defence of the fuel subsidy removed by her husband, President Bola Tinubu, on his inauguration on May 29, 2023.",
+      "summary": "[Premium Times] \"Security intelligence indicates that criminal and terrorist elements in the Lake Chad axis are attempting to exploit this movement,\" the minister said during a joint ministerial press briefing at the Office of the National Security Adviser (ONSA).",
       "links": [
-        "https://allafrica.com/stories/202612210063.html"
+        "https://allafrica.com/stories/202612220117.html"
       ]
     },
     {
-      "headline": "\u2018Massacre them all\u2019: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
-      "countries": [
-        "France",
-        "Israel"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 1,
-      "summary": "\n\n  \n      \n      \n\u2018Massacre them all\u2019: French pupils from Jewish schools sent to help Israeli army during Gaza genocide\n\n    \n    \n\n        \n    \n                French Education Minister Edouard Geffray announced an inquiry after an investigation by the media outlet Disclose revealed that private ",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/massacre-them-all-french-pupils-jewish-schools-sent-help-israeli-army"
-      ]
-    },
-    {
-      "headline": "Nigeria: EFCC Goes to Supreme Court Over Order Directing Unfreezing of Aisha Achimugu's Bank Accounts",
-      "countries": [
-        "Nigeria"
-      ],
+      "headline": "South Sudan: Famine Projected in Three Areas of South Sudan As UN Agencies Call for Urgent Action",
+      "countries": [],
       "regions": [
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[This Day] Abuja -- The Economic and Financial Crimes Commission (EFCC), has disclosed that it has approached the Supreme Court to challenge the orders of the Court of Appeal directing the commission to unfreeze the bank accounts related to Aisha Achimugu.",
+      "summary": "[WFP] Urgent food, nutrition and livelihood assistance are needed to prevent famine and save lives ahead of the lean season, when the crisis could worsen.",
       "links": [
-        "https://allafrica.com/stories/202612210066.html"
+        "https://allafrica.com/stories/202612210766.html"
       ]
     },
     {
-      "headline": "New Israeli government pushes for mandatory three-year military service amid shortage of soldiers",
+      "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
       "countries": [
         "Israel"
       ],
       "regions": [
-        "Middle East"
+        "Europe"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \nNew Israeli government pushes for mandatory three-year military service amid shortage of soldiers\n\n    \n    \n\n          \n      \n      \n        Submitted by \nMEE staff\n on \nSun, 12/20/2026 - 12:31\n\n        \n      \n    \n      \n    \n                Eisenkot acknowledges severe milita",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
       "links": [
-        "https://www.middleeasteye.net/news/israel-pushes-mandatory-three-year-military-service-after-reported-shortage-soldiers"
+        "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "Frankie Valli, Four Seasons leader with enduring falsetto and Jersey Boys inspiration, dies at 92",
+      "headline": "Heading to Orchard Road on Christmas Eve? Here's what to know about road closures and crowds",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "He died at home, surrounded by relatives and close friends, his family said in a statement posted to social media.",
+      "summary": "The public is advised to check a live map from 5pm on Dec 24 for real-time crowd levels and area closures, and consider using Somerset MRT station instead of Orchard MRT station.",
       "links": [
-        "https://www.channelnewsasia.com/lifestyle/entertainment/frankie-valli-four-seasons-dead-6728996"
+        "https://www.channelnewsasia.com/singapore/orchard-road-christmas-eve-crowd-control-closures-6731221"
       ]
     },
     {
-      "headline": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[SADC] The Southern African Development Community Administrative Tribunal (SADCAT) marked a significant milestone with a Retirement and Swearing-in Ceremony held at the Industrial Court in Gaborone, Botswana, on 30 November 2026. The event honoured six outgoing Justices for their distinguished servi",
-      "links": [
-        "https://allafrica.com/stories/202612010304.html"
-      ]
-    },
-    {
-      "headline": "Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack",
-      "countries": [],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 1,
-      "summary": "\n\n  \n      \n      \nJewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack\n\n    \n    \n\n          \n      \n      \n        Submitted by \nElis Gjevori\n on \nSun, 12/20/2026 - 22:22\n\n        \n      \n    \n      \n    \n                Settlers set fire to a Palestinian ",
-      "links": [
-        "https://www.middleeasteye.net/news/jewish-settlers-wound-five-palestinians-including-11-year-old-boy-latest-west-bank-attack"
-      ]
-    },
-    {
-      "headline": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+      "headline": "Andy Lau's 14-year-old daughter Hanna makes rare public appearance at his Hong Kong concert",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "",
+      "summary": "The Hong Kong superstar, who has largely kept his family out of the public eye, also unveiled a wedding portrait of himself and his Malaysian wife Carol Chu, whom he married in Las Vegas in 2008.",
       "links": [
-        "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076"
+        "https://www.channelnewsasia.com/lifestyle/entertainment/andy-lau-daughter-hanna-carol-chu-hong-kong-concert-6731231"
       ]
     },
     {
-      "headline": "Sudan: 51 Held in Sudan Prison On Political Charges for Nearly Three Years - Emergency Lawyers",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Dabanga] White Nile State -- The Emergency Lawyers group says 51 people have been held in El Houtiya prison in White Nile state for nearly three years over what it says are politically motivated accusations, without their cases being resolved. The group describes the detention conditions as 'tragic",
-      "links": [
-        "https://allafrica.com/stories/202612210058.html"
-      ]
-    },
-    {
-      "headline": "France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza",
+      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
       "countries": [
-        "France",
         "Israel"
       ],
       "regions": [
-        "Middle East"
+        "Americas"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \nFrance talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza\n\n    \n    \n\n          \n      \n      \n        Submitted by \nElis Gjevori\n on \nSun, 12/20/2026 - 20:39\n\n        \n      \n    \n      \n    \n                Barrot hails France\u2019s \u2018unique bond\u2019 ",
+      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
       "links": [
-        "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza"
+        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-21 (extractive mode)\n\n* South Africa: Three Held After Teen Initiate Dies in Free State - South African News Briefs - December 21, 2026 (AllAfrica News: Latest, 1 outlets)\n* Rebecca Lim flew helper\u2019s daughter in from the Philippines and treated the pair to a BTS concert in Singapore (Latest News, 1 outlets)\n* Nigeria: First Lady, Oluremi Tinubu Defends Fuel Subsidy Removal Says Move Earned Nigeria Global Recognition (AllAfrica News: Latest, 1 outlets)\n* \u2018Massacre them all\u2019: French pupils from Jewish schools sent to help Israeli army during Gaza genocide (Section Feed, 1 outlets)\n* Nigeria: EFCC Goes to Supreme Court Over Order Directing Unfreezing of Aisha Achimugu's Bank Accounts (AllAfrica News: Latest, 1 outlets)\n* New Israeli government pushes for mandatory three-year military service amid shortage of soldiers (Section Feed, 1 outlets)\n* Frankie Valli, Four Seasons leader with enduring falsetto and Jersey Boys inspiration, dies at 92 (Latest News, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack (Section Feed, 1 outlets)\n* Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports (Latest News, 1 outlets)\n* Sudan: 51 Held in Sudan Prison On Political Charges for Nearly Three Years - Emergency Lawyers (AllAfrica News: Latest, 1 outlets)\n* France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza (Section Feed, 1 outlets)"
+  "narrative": "State of the World - 2026-12-22 (extractive mode)\n\n* Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report (Section Feed, 2 outlets)\n* Africa: Africa CDC and Who High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response (AllAfrica News: Latest, 1 outlets)\n* South Africa: Gauteng Steps Up Drive to Address Medicine Shortages - South African News Briefs - December 22, 2026 (AllAfrica News: Latest, 1 outlets)\n* Famous Tokyo tonkatsu chain Maisen, where chefs must pass a pork cutlet test, coming to Singapore in January 2027 (Latest News, 1 outlets)\n* Sudan: Sudan's People 'Cannot Afford Another Year of War', UN Deputy Relief Chief Tells Security Council (AllAfrica News: Latest, 1 outlets)\n* Congo-Kinshasa: TV5 Monde Suspended By DR Congo Media Regulatory Body Over Reports On President's Family (AllAfrica News: Latest, 1 outlets)\n* Nigeria: Nigeria Shuts Borders With Niger Over Suspected Terrorists' Exploitation of Migrant Influx (AllAfrica News: Latest, 1 outlets)\n* South Sudan: Famine Projected in Three Areas of South Sudan As UN Agencies Call for Urgent Action (AllAfrica News: Latest, 1 outlets)\n* Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (BBC News, 1 outlets)\n* Heading to Orchard Road on Christmas Eve? Here's what to know about road closures and crowds (Latest News, 1 outlets)\n* Andy Lau's 14-year-old daughter Hanna makes rare public appearance at his Hong Kong concert (Latest News, 1 outlets)\n* Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office (NPR Topics: World, 1 outlets)"
 }
