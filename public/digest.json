@@ -1,35 +1,133 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-22T07:01:56.560737+00:00",
-  "digest_words": 269,
+  "generated_at": "2026-12-23T07:02:34.440064+00:00",
+  "digest_words": 256,
   "clusters": [
     {
-      "headline": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+      "headline": "Former Lebanese prime minister and president among those indicted over 2020 Beirut port blast",
       "countries": [],
       "regions": [
         "Middle East"
       ],
       "outlets": 2,
-      "summary": "\n\n  \n      \n      \nHouthi weapons network runs through Djibouti, Red Sea country with US naval base: Report\n\n    \n    \n\n        \n    \n                \n\nA company linked to the family of Djibouti's ruler has been helping supply&nbsp;Yemen's&nbsp;Houthis with detonators, bomb-making chemicals and expl",
+      "summary": "\n\n  \n      \n      \nFormer Lebanese prime minister and president among those indicted over 2020 Beirut port blast\n\n    \n    \n\n        \n    \n                A Lebanese judge on Monday indicted more than 50 former officials for murder and other charges over the 2020 Beirut port explosion, including for",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-weapons-network-runs-through-djibouti-red-sea-country-us-naval",
-        "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/former-lebanese-prime-minister-and-president-among-those-indicted-over",
+        "https://www.middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast"
       ]
     },
     {
-      "headline": "Africa: Africa CDC and Who High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
+      "headline": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "\n\n  \n      \n      \nSaudi Arabia to purchase ballistic missile early warning system amid Houthi attacks\n\n    \n    \n\n        \n    \n                The&nbsp;US&nbsp;State Department has notified Congress that it plans to sell&nbsp;Saudi Arabia&nbsp;a ballistic missile warning and satellite communicatio",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
+        "https://www.middleeasteye.net/news/saudi-arabia-purchase-satellite-ballistic-missile-early-warning-system-amid-houthi-attacks"
+      ]
+    },
+    {
+      "headline": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "countries": [],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+      "links": [
+        "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+        "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf"
+      ]
+    },
+    {
+      "headline": "Arnold Schwarzenegger, Hilary Swank, Steven Spielberg and more pay tribute to Clint Eastwood after his death",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "The actor and director died on Tuesday (Dec 22) of natural causes, family spokesperson Susie Arons said in a statement. He was 96.&nbsp;",
+      "links": [
+        "https://www.channelnewsasia.com/lifestyle/entertainment/clint-eastwood-death-tributes-steven-spielberg-arnold-schwarzenegger-6733391"
+      ]
+    },
+    {
+      "headline": "Africa: Beyond the Frontlines - How Furaha Is Building Trust and Protecting Lives in the Fight Against Ebola",
       "countries": [],
       "regions": [
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[Africa CDC] Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026",
+      "summary": "[Africa CDC] In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.",
       "links": [
-        "https://allafrica.com/stories/202612220006.html"
+        "https://allafrica.com/stories/202612220005.html"
       ]
     },
     {
-      "headline": "South Africa: Gauteng Steps Up Drive to Address Medicine Shortages - South African News Briefs - December 22, 2026",
+      "headline": "Why did the University of Toronto reject its own report on discrimination against Muslims and Palestinians?",
+      "countries": [
+        "Canada"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 1,
+      "summary": "\n\n  \n      \n      \nWhy did the University of Toronto reject its own report on discrimination against Muslims and Palestinians?\n\n    \n    \n\n          \n      \n      \n        Submitted by \nYasmine El-Sabawi\n on \nFri, 11/20/2026 - 17:35\n\n        \n      \n    \n      \n    \n                Students tell Mid",
+      "links": [
+        "https://www.middleeasteye.net/news/why-university-toronto-reject-report-discrimination-muslims-palestinians"
+      ]
+    },
+    {
+      "headline": "Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects",
+      "countries": [
+        "Egypt",
+        "Ethiopia"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Addis Standard] Addis Abeba -- Ethiopia has demanded more than $22.5 billion in compensation from Egypt, accusing Cairo of obstructing the country's water development projects through diplomatic pressure on international financial institutions, interference in negotiations and support for what it d",
+      "links": [
+        "https://allafrica.com/stories/202612230026.html"
+      ]
+    },
+    {
+      "headline": "Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action",
+      "countries": [
+        "Singapore"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "In an open letter, the chief executive of the Cyber Security Agency of Singapore outlined four measures businesses should adopt immediately: \"Lock down, find first, fix fast and be ready\".",
+      "links": [
+        "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+      ]
+    },
+    {
+      "headline": "\u2018They feel unsafe\u2019: Killing of Chinese immigrant Jacky Liang reignites fears among Asian New Yorkers",
+      "countries": [
+        "China"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Last month\u2019s fatal subway attack has sparked protests and renewed calls for greater protection, even as the community remains divided over how best to address safety concerns.",
+      "links": [
+        "https://www.channelnewsasia.com/world/jacky-liang-killing-fears-asian-new-yorkers-6733596"
+      ]
+    },
+    {
+      "headline": "South Africa: Limpopo Surviving Conjoined Twin Dies - South African News Briefs - December 23, 2026",
       "countries": [
         "South Africa"
       ],
@@ -39,126 +137,39 @@
       "outlets": 1,
       "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612220092.html"
+        "https://allafrica.com/stories/202612230109.html"
       ]
     },
     {
-      "headline": "Famous Tokyo tonkatsu chain Maisen, where chefs must pass a pork cutlet test, coming to Singapore in January 2027",
+      "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
       "countries": [
-        "Japan",
+        "United States",
+        "Israel",
+        "Iran"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "outlets": 1,
+      "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+      "links": [
+        "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+      ]
+    },
+    {
+      "headline": "Singapore to step up enforcement against data protection lapses amid surge in cyber incidents",
+      "countries": [
         "Singapore"
       ],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "Fail the test and you can\u2019t cook its tonkatsu. Even the Singapore outlet\u2019s head chef underwent a month of training in Tokyo to earn his certification.",
+      "summary": "Organisations that cannot adequately protect personal data should take the relevant databases offline or limit the data they hold, the commission said.",
       "links": [
-        "https://www.channelnewsasia.com/lifestyle/dining/famous-tokyo-tonkatsu-chain-singapore-6731141"
-      ]
-    },
-    {
-      "headline": "Sudan: Sudan's People 'Cannot Afford Another Year of War', UN Deputy Relief Chief Tells Security Council",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[OCHA] Briefing to the Security Council on the humanitarian situation in Sudan by Mohamed Yahya, UN Assistant Secretary-General for Humanitarian Affairs, on behalf of Tom Fletcher, Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator",
-      "links": [
-        "https://allafrica.com/stories/202612220077.html"
-      ]
-    },
-    {
-      "headline": "Congo-Kinshasa: TV5 Monde Suspended By DR Congo Media Regulatory Body Over Reports On President's Family",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[CPJ] Kinshasa -- The Committee to Protect Journalists calls on the Democratic Republic of the Congo's (DRC) media regulator, the Superior Council for Audiovisual and Communication (CSAC), to immediately lift the suspension on French broadcaster TV5 Monde.",
-      "links": [
-        "https://allafrica.com/stories/202612220038.html"
-      ]
-    },
-    {
-      "headline": "Nigeria: Nigeria Shuts Borders With Niger Over Suspected Terrorists' Exploitation of Migrant Influx",
-      "countries": [
-        "Nigeria"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Premium Times] \"Security intelligence indicates that criminal and terrorist elements in the Lake Chad axis are attempting to exploit this movement,\" the minister said during a joint ministerial press briefing at the Office of the National Security Adviser (ONSA).",
-      "links": [
-        "https://allafrica.com/stories/202612220117.html"
-      ]
-    },
-    {
-      "headline": "South Sudan: Famine Projected in Three Areas of South Sudan As UN Agencies Call for Urgent Action",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[WFP] Urgent food, nutrition and livelihood assistance are needed to prevent famine and save lives ahead of the lean season, when the crisis could worsen.",
-      "links": [
-        "https://allafrica.com/stories/202612210766.html"
-      ]
-    },
-    {
-      "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "countries": [
-        "Israel"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "outlets": 1,
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Heading to Orchard Road on Christmas Eve? Here's what to know about road closures and crowds",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "The public is advised to check a live map from 5pm on Dec 24 for real-time crowd levels and area closures, and consider using Somerset MRT station instead of Orchard MRT station.",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/orchard-road-christmas-eve-crowd-control-closures-6731221"
-      ]
-    },
-    {
-      "headline": "Andy Lau's 14-year-old daughter Hanna makes rare public appearance at his Hong Kong concert",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "The Hong Kong superstar, who has largely kept his family out of the public eye, also unveiled a wedding portrait of himself and his Malaysian wife Carol Chu, whom he married in Las Vegas in 2008.",
-      "links": [
-        "https://www.channelnewsasia.com/lifestyle/entertainment/andy-lau-daughter-hanna-carol-chu-hong-kong-concert-6731231"
-      ]
-    },
-    {
-      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "countries": [
-        "Israel"
-      ],
-      "regions": [
-        "Americas"
-      ],
-      "outlets": 1,
-      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
-      "links": [
-        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+        "https://www.channelnewsasia.com/singapore/pdpc-step-up-enforcement-protect-personal-data-6733296"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-22 (extractive mode)\n\n* Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report (Section Feed, 2 outlets)\n* Africa: Africa CDC and Who High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response (AllAfrica News: Latest, 1 outlets)\n* South Africa: Gauteng Steps Up Drive to Address Medicine Shortages - South African News Briefs - December 22, 2026 (AllAfrica News: Latest, 1 outlets)\n* Famous Tokyo tonkatsu chain Maisen, where chefs must pass a pork cutlet test, coming to Singapore in January 2027 (Latest News, 1 outlets)\n* Sudan: Sudan's People 'Cannot Afford Another Year of War', UN Deputy Relief Chief Tells Security Council (AllAfrica News: Latest, 1 outlets)\n* Congo-Kinshasa: TV5 Monde Suspended By DR Congo Media Regulatory Body Over Reports On President's Family (AllAfrica News: Latest, 1 outlets)\n* Nigeria: Nigeria Shuts Borders With Niger Over Suspected Terrorists' Exploitation of Migrant Influx (AllAfrica News: Latest, 1 outlets)\n* South Sudan: Famine Projected in Three Areas of South Sudan As UN Agencies Call for Urgent Action (AllAfrica News: Latest, 1 outlets)\n* Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (BBC News, 1 outlets)\n* Heading to Orchard Road on Christmas Eve? Here's what to know about road closures and crowds (Latest News, 1 outlets)\n* Andy Lau's 14-year-old daughter Hanna makes rare public appearance at his Hong Kong concert (Latest News, 1 outlets)\n* Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office (NPR Topics: World, 1 outlets)"
+  "narrative": "State of the World - 2026-12-23 (extractive mode)\n\n* Former Lebanese prime minister and president among those indicted over 2020 Beirut port blast (Section Feed, 2 outlets)\n* Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks (Section Feed, 2 outlets)\n* Clint Eastwood, Oscar-winning Hollywood director, dies aged 96 (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Arnold Schwarzenegger, Hilary Swank, Steven Spielberg and more pay tribute to Clint Eastwood after his death (Latest News, 1 outlets)\n* Africa: Beyond the Frontlines - How Furaha Is Building Trust and Protecting Lives in the Fight Against Ebola (AllAfrica News: Latest, 1 outlets)\n* Why did the University of Toronto reject its own report on discrimination against Muslims and Palestinians? (Section Feed, 1 outlets)\n* Ethiopia: Ethiopia Demands $22.5 Billion Compensation From Egypt Over Alleged Obstruction of Nile Projects (AllAfrica News: Latest, 1 outlets)\n* Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action (Latest News, 1 outlets)\n* \u2018They feel unsafe\u2019: Killing of Chinese immigrant Jacky Liang reignites fears among Asian New Yorkers (Latest News, 1 outlets)\n* South Africa: Limpopo Surviving Conjoined Twin Dies - South African News Briefs - December 23, 2026 (AllAfrica News: Latest, 1 outlets)\n* Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran (NPR Topics: World, 1 outlets)\n* Singapore to step up enforcement against data protection lapses amid surge in cyber incidents (Latest News, 1 outlets)"
 }
