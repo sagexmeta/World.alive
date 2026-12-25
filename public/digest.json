@@ -1,180 +1,171 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-24T07:02:24.438452+00:00",
-  "digest_words": 266,
+  "generated_at": "2026-12-25T07:02:13.262605+00:00",
+  "digest_words": 229,
   "clusters": [
     {
-      "headline": "Conditions in Gaza are 'hell on earth', says former World Food Programme head",
-      "countries": [],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 2,
-      "summary": "\n\n  \n      \n      \nConditions in Gaza are 'hell on earth', says former World Food Programme head\n\n    \n    \n\n        \n    \n                After returning from a visit to Gaza in December, David Beasley, the former head of the World Food Programme and a former governor of South Carolina, has said th",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head",
-        "https://www.middleeasteye.net/news/conditions-gaza-are-hell-earth-says-former-world-food-programme-head"
-      ]
-    },
-    {
-      "headline": "Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home",
+      "headline": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
       "countries": [
-        "Iran"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 2,
-      "summary": "\n\n  \n      \n      \nHegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home\n\n    \n    \n\n        \n    \n                US Secretary of War Pete Hegseth has denied an allegation by conservative podcaster Tucker Carlson that he is pushing for new strikes on Iran because his wife is",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/hegseth-denies-pushing-new-iran-strikes-pay-mortgage-tennessee-home",
-        "https://www.middleeasteye.net/news/hegseth-denies-he-lobbying-resumption-iran-war-pay-tennessee-compound"
-      ]
-    },
-    {
-      "headline": "SpaceX says it slowed Starlink in Ukraine over \u2018unauthorized drone use\u2019",
-      "countries": [
-        "Ukraine"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "outlets": 2,
-      "summary": "Elon Musk&#039;s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
-      "links": [
-        "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "countries": [
-        "Kenya"
+        "South Africa"
       ],
       "regions": [
         "Africa",
         "Europe"
       ],
       "outlets": 2,
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "US and China agree to extend trade truce by six months",
-      "countries": [
-        "China"
-      ],
+      "headline": "US senators urge Eisenkot to open medical evacuations for Gaza: Report",
+      "countries": [],
       "regions": [
-        "Europe",
         "Middle East"
       ],
       "outlets": 2,
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "summary": "\n\n  \n      \n      \nUS senators urge Eisenkot to open medical evacuations for Gaza: Report\n\n    \n    \n\n        \n    \n                More than 20 US senators have signed a letter addressed to Israel's new prime minister, Gadi Eisenkot, asking that he open up medical evacuation routes for more than 21",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/us-senators-urge-eisenkot-open-medical-evacuations-gaza-report",
+        "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report"
       ]
     },
     {
-      "headline": "Africa: Africa CDC and Who High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Africa CDC] Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026",
-      "links": [
-        "https://allafrica.com/stories/202612220006.html"
-      ]
-    },
-    {
-      "headline": "Ethiopia: A Shifting Constitutional Order, a Movement At a Crossroads - Rethinking the Oromo Struggle in a Multinational Ethiopia",
-      "countries": [
-        "Ethiopia"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Addis Standard] Addis Abeba -- The Oromo national struggle emerged from a historical experience of political marginalization, cultural suppression, economic exploitation, and the denial of collective political rights. The 1995 Constitution provided an important legal framework for addressing these ",
-      "links": [
-        "https://allafrica.com/stories/202612230616.html"
-      ]
-    },
-    {
-      "headline": "South Africa: Six Killed by Lightning During Football Match in Limpopo - South African News Briefs - December 24, 2026",
-      "countries": [
-        "South Africa"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[allAfrica]",
-      "links": [
-        "https://allafrica.com/stories/202612240094.html"
-      ]
-    },
-    {
-      "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+      "headline": "U.S. and China agree to extend their trade truce for 6 months",
       "countries": [
         "United States",
-        "Israel",
-        "Iran"
+        "China"
       ],
       "regions": [
-        "Americas"
-      ],
-      "outlets": 1,
-      "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-      "links": [
-        "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-      ]
-    },
-    {
-      "headline": "Somalia: Somaliland President, Israel's Foreign Minister Lapid Discuss Security and Economic Ties",
-      "countries": [
-        "Israel"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Horn Diplomat] Hargeisa -- Somaliland President Abdirahman Mohamed Abdullahi (Irro) and Israeli Foreign Minister Yair Lapid discussed security and economic cooperation in a phone call and agreed to keep working to strengthen ties.",
-      "links": [
-        "https://allafrica.com/stories/202612240037.html"
-      ]
-    },
-    {
-      "headline": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "countries": [
-        "Australia"
-      ],
-      "regions": [
+        "Americas",
         "Europe"
       ],
-      "outlets": 1,
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "outlets": 2,
+      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
+        "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+        "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "Hong Kong Jockey Club takes in 2 horses on \u2018exceptional basis\u2019 after riding school closes",
+      "headline": "I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "The Hong Kong Jockey Club has taken in two horses on an \u201cexceptional basis\u201d amid welfare concerns after a private riding school with 26 equines shut down.\nThe club on Thursday said it was aware of the public\u2019s concern regarding the closure of the International Riding Centre and had been working to f",
+      "summary": "What began as a quiet four-hour shift wrapping Christmas gifts for the Singapore Red Cross quickly became a test of speed and humility for CNA\u2019s Nicole Lam.",
       "links": [
-        "https://www.scmp.com/news/hong-kong/society/article/3379222/hong-kong-jockey-club-takes-2-horses-exceptional-basis-after-riding-school-closes"
+        "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606"
+      ]
+    },
+    {
+      "headline": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[SADC] The Southern African Development Community Administrative Tribunal (SADCAT) marked a significant milestone with a Retirement and Swearing-in Ceremony held at the Industrial Court in Gaborone, Botswana, on 30 November 2026. The event honoured six outgoing Justices for their distinguished servi",
+      "links": [
+        "https://allafrica.com/stories/202612010304.html"
+      ]
+    },
+    {
+      "headline": "Tanzania: Tanzania's Tourism Industry Prepares for a Cashless Future As Payment Rules Take Effect",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Daily News] Arusha -- From January 2027, Tanzania's tourism businesses will face a new commercial reality: electronic payments will become the prescribed method for a growing range of transactions, from hotel accommodation and restaurant bills to transport and organised excursions.",
+      "links": [
+        "https://allafrica.com/stories/202612240508.html"
+      ]
+    },
+    {
+      "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "countries": [
+        "Ukraine"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "outlets": 1,
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Nigeria: Nigerian Court Upholds Annulment of Opposition Figure Atiku's Presidential Nomination",
+      "countries": [
+        "Nigeria"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[RFI] Nigeria's Court of Appeal has upheld a ruling that annulled the nomination of former Vice President Atiku Abubakar as his party's presidential candidate, casting further doubt on his participation in the election less than a month away.",
+      "links": [
+        "https://allafrica.com/stories/202612240180.html"
+      ]
+    },
+    {
+      "headline": "West Africa: Ambassador Guangli Applauds Algeria's Leading Role in Sahel Security, Stability",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Algerie Presse Service] The Ambassador of the People's Republic of China to Algeria, Dong Guangli, on Wednesday praised Algeria's indispensable role in promoting security and stability in the Sahel, describing the release of the six Chinese hostages as \"an embodiment of the deep cooperation\" betwee",
+      "links": [
+        "https://allafrica.com/stories/202612240387.html"
+      ]
+    },
+    {
+      "headline": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "",
+      "links": [
+        "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661"
+      ]
+    },
+    {
+      "headline": "Singapore files charges against Megaspeed, deepening firm\u2019s woes amid Jensen Huang affair",
+      "countries": [
+        "Singapore"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Megaspeed International \u2013 the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia \u2013 will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company.\nThe charges were filed against Me",
+      "links": [
+        "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair"
+      ]
+    },
+    {
+      "headline": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "countries": [
+        "United States",
+        "China"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "",
+      "links": [
+        "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-24 (extractive mode)\n\n* Conditions in Gaza are 'hell on earth', says former World Food Programme head (Section Feed, 2 outlets)\n* Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home (Section Feed, 2 outlets)\n* SpaceX says it slowed Starlink in Ukraine over \u2018unauthorized drone use\u2019 (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Kenya declares itself free of Ebola after 42 days with no new cases (BBC News, 2 outlets)\n* US and China agree to extend trade truce by six months (BBC News, 2 outlets)\n* Africa: Africa CDC and Who High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response (AllAfrica News: Latest, 1 outlets)\n* Ethiopia: A Shifting Constitutional Order, a Movement At a Crossroads - Rethinking the Oromo Struggle in a Multinational Ethiopia (AllAfrica News: Latest, 1 outlets)\n* South Africa: Six Killed by Lightning During Football Match in Limpopo - South African News Briefs - December 24, 2026 (AllAfrica News: Latest, 1 outlets)\n* Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran (NPR Topics: World, 1 outlets)\n* Somalia: Somaliland President, Israel's Foreign Minister Lapid Discuss Security and Economic Ties (AllAfrica News: Latest, 1 outlets)\n* 'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover (BBC News, 1 outlets)\n* Hong Kong Jockey Club takes in 2 horses on \u2018exceptional basis\u2019 after riding school closes (News - South China Morning Post, 1 outlets)"
+  "narrative": "State of the World - 2026-12-25 (extractive mode)\n\n* Prominent Zimbabwean anti-sanctions activist shot dead in South Africa (BBC News, 2 outlets)\n* US senators urge Eisenkot to open medical evacuations for Gaza: Report (Section Feed, 2 outlets)\n* U.S. and China agree to extend their trade truce for 6 months (NPR Topics: World, 2 outlets)\n* I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt (Latest News, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Tanzania: Tanzania's Tourism Industry Prepares for a Cashless Future As Payment Rules Take Effect (AllAfrica News: Latest, 1 outlets)\n* 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News, 1 outlets)\n* Nigeria: Nigerian Court Upholds Annulment of Opposition Figure Atiku's Presidential Nomination (AllAfrica News: Latest, 1 outlets)\n* West Africa: Ambassador Guangli Applauds Algeria's Leading Role in Sahel Security, Stability (AllAfrica News: Latest, 1 outlets)\n* Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system (Latest News, 1 outlets)\n* Singapore files charges against Megaspeed, deepening firm\u2019s woes amid Jensen Huang affair (News - South China Morning Post, 1 outlets)\n* Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation (Latest News, 1 outlets)"
 }
