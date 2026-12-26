@@ -1,10 +1,10 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-25T07:02:13.262605+00:00",
-  "digest_words": 229,
+  "generated_at": "2026-12-26T07:02:22.238276+00:00",
+  "digest_words": 253,
   "clusters": [
     {
-      "headline": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "countries": [
         "South Africa"
       ],
@@ -13,52 +13,118 @@
         "Europe"
       ],
       "outlets": 2,
-      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "US senators urge Eisenkot to open medical evacuations for Gaza: Report",
+      "headline": "DR Congo floods kill at least 115 in Kinshasa",
       "countries": [],
       "regions": [
-        "Middle East"
-      ],
-      "outlets": 2,
-      "summary": "\n\n  \n      \n      \nUS senators urge Eisenkot to open medical evacuations for Gaza: Report\n\n    \n    \n\n        \n    \n                More than 20 US senators have signed a letter addressed to Israel's new prime minister, Gadi Eisenkot, asking that he open up medical evacuation routes for more than 21",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/us-senators-urge-eisenkot-open-medical-evacuations-gaza-report",
-        "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report"
-      ]
-    },
-    {
-      "headline": "U.S. and China agree to extend their trade truce for 6 months",
-      "countries": [
-        "United States",
-        "China"
-      ],
-      "regions": [
-        "Americas",
+        "Africa",
         "Europe"
       ],
       "outlets": 2,
-      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
       "links": [
-        "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-        "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt",
+      "headline": "Nigeria: Kebbi Government Condemns Killing Of APC Supporter In Gulma, Accuses ADC Supporters Of Political Murder, Demands Immediate Justice",
+      "countries": [
+        "Nigeria"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Kebbi State] The Kebbi State Government has expressed grave concern over the disturbing escalation of political violence in the state, following the gruesome killing of an All Progressives Congress (APC) supporter, Shafiu Salihu, in Gulma, allegedly by supporters of the African Democratic Congress ",
+      "links": [
+        "https://allafrica.com/stories/202612250285.html"
+      ]
+    },
+    {
+      "headline": "South Africa: Six Killed by Lightning During Football Match in Limpopo - South African News Briefs - December 24, 2026",
+      "countries": [
+        "South Africa"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[allAfrica]",
+      "links": [
+        "https://allafrica.com/stories/202612240094.html"
+      ]
+    },
+    {
+      "headline": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
+      "countries": [
+        "Singapore"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "At the helm of Casa Holdings, the second-generation entrepreneur is bringing together the group\u2019s home appliance and building materials businesses while making a bigger push into online retail.",
+      "links": [
+        "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146"
+      ]
+    },
+    {
+      "headline": "Her three children were national ju-jitsu athletes \u2013 so this mother became one herself at 41 to support them",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "What began as a quiet four-hour shift wrapping Christmas gifts for the Singapore Red Cross quickly became a test of speed and humility for CNA\u2019s Nicole Lam.",
+      "summary": "Luo Ling Ling took up ju-jitsu after a health scare and introduced her children to the sport. When she could not accompany her injured son into the warm-up area at a competition, she decided to become more than a spectator. The mother of four has since won 20 medals for Singapore.",
       "links": [
-        "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606"
+        "https://www.channelnewsasia.com/lifestyle/women/singapore-mum-ju-jitsu-national-athlete-6650191"
+      ]
+    },
+    {
+      "headline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+      "countries": [
+        "Singapore"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Immigration officers had to clear travellers manually after a major system outage affected almost all of Malaysia\u2019s 114 immigration checkpoints on Saturday morning.",
+      "links": [
+        "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+      ]
+    },
+    {
+      "headline": "'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "A recent government report found that satisfaction with point-to-point transport has declined among people with disabilities, with those who spoke to CNA citing rising fares, inaccessible apps and unhelpful drivers.",
+      "links": [
+        "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531"
+      ]
+    },
+    {
+      "headline": "South Africa: Police Follow Leads After Shauwn Mkhize's Influencer Stepdaughter Is Murdered in Joburg",
+      "countries": [
+        "South Africa"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Daily Maverick] Sbahle Mpisane, stepdaughter of Shauwn Mkhize, has been found stabbed to death in Johannesburg, months after posting online about an apparent stalker she feared might kill her.",
+      "links": [
+        "https://allafrica.com/stories/202612250024.html"
       ]
     },
     {
@@ -71,32 +137,6 @@
       "summary": "[SADC] The Southern African Development Community Administrative Tribunal (SADCAT) marked a significant milestone with a Retirement and Swearing-in Ceremony held at the Industrial Court in Gaborone, Botswana, on 30 November 2026. The event honoured six outgoing Justices for their distinguished servi",
       "links": [
         "https://allafrica.com/stories/202612010304.html"
-      ]
-    },
-    {
-      "headline": "Tanzania: Tanzania's Tourism Industry Prepares for a Cashless Future As Payment Rules Take Effect",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Daily News] Arusha -- From January 2027, Tanzania's tourism businesses will face a new commercial reality: electronic payments will become the prescribed method for a growing range of transactions, from hotel accommodation and restaurant bills to transport and organised excursions.",
-      "links": [
-        "https://allafrica.com/stories/202612240508.html"
-      ]
-    },
-    {
-      "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "countries": [
-        "Ukraine"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "outlets": 1,
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
@@ -124,48 +164,7 @@
       "links": [
         "https://allafrica.com/stories/202612240387.html"
       ]
-    },
-    {
-      "headline": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "",
-      "links": [
-        "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661"
-      ]
-    },
-    {
-      "headline": "Singapore files charges against Megaspeed, deepening firm\u2019s woes amid Jensen Huang affair",
-      "countries": [
-        "Singapore"
-      ],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Megaspeed International \u2013 the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia \u2013 will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company.\nThe charges were filed against Me",
-      "links": [
-        "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair"
-      ]
-    },
-    {
-      "headline": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "countries": [
-        "United States",
-        "China"
-      ],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "",
-      "links": [
-        "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406"
-      ]
     }
   ],
-  "narrative": "State of the World - 2026-12-25 (extractive mode)\n\n* Prominent Zimbabwean anti-sanctions activist shot dead in South Africa (BBC News, 2 outlets)\n* US senators urge Eisenkot to open medical evacuations for Gaza: Report (Section Feed, 2 outlets)\n* U.S. and China agree to extend their trade truce for 6 months (NPR Topics: World, 2 outlets)\n* I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt (Latest News, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Tanzania: Tanzania's Tourism Industry Prepares for a Cashless Future As Payment Rules Take Effect (AllAfrica News: Latest, 1 outlets)\n* 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (BBC News, 1 outlets)\n* Nigeria: Nigerian Court Upholds Annulment of Opposition Figure Atiku's Presidential Nomination (AllAfrica News: Latest, 1 outlets)\n* West Africa: Ambassador Guangli Applauds Algeria's Leading Role in Sahel Security, Stability (AllAfrica News: Latest, 1 outlets)\n* Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system (Latest News, 1 outlets)\n* Singapore files charges against Megaspeed, deepening firm\u2019s woes amid Jensen Huang affair (News - South China Morning Post, 1 outlets)\n* Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation (Latest News, 1 outlets)"
+  "narrative": "State of the World - 2026-12-26 (extractive mode)\n\n* South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News, 2 outlets)\n* DR Congo floods kill at least 115 in Kinshasa (BBC News, 2 outlets)\n* Nigeria: Kebbi Government Condemns Killing Of APC Supporter In Gulma, Accuses ADC Supporters Of Political Murder, Demands Immediate Justice (AllAfrica News: Latest, 1 outlets)\n* South Africa: Six Killed by Lightning During Football Match in Limpopo - South African News Briefs - December 24, 2026 (AllAfrica News: Latest, 1 outlets)\n* His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction (Latest News, 1 outlets)\n* Her three children were national ju-jitsu athletes \u2013 so this mother became one herself at 41 to support them (Latest News, 1 outlets)\n* Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border (Latest News, 1 outlets)\n* 'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities (Latest News, 1 outlets)\n* South Africa: Police Follow Leads After Shauwn Mkhize's Influencer Stepdaughter Is Murdered in Joburg (AllAfrica News: Latest, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Nigeria: Nigerian Court Upholds Annulment of Opposition Figure Atiku's Presidential Nomination (AllAfrica News: Latest, 1 outlets)\n* West Africa: Ambassador Guangli Applauds Algeria's Leading Role in Sahel Security, Stability (AllAfrica News: Latest, 1 outlets)"
 }
