@@ -1,10 +1,69 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-26T07:02:22.238276+00:00",
-  "digest_words": 253,
+  "generated_at": "2026-12-27T07:02:00.578080+00:00",
+  "digest_words": 237,
   "clusters": [
     {
-      "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "headline": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+      "countries": [
+        "Turkey",
+        "Israel"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "\n\n  \n      \n      \nTurkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says\n\n    \n    \n\n        \n    \n                Hamas chief Khalil al-Hayya was placed under tight security by Turkish authorities during Benjamin Netanyahu\u2019s final weeks as Israeli prime minister amid",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report",
+        "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says"
+      ]
+    },
+    {
+      "headline": "Over 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office",
+      "countries": [],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "\n\n  \n      \n      \nOver 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office\n\n    \n    \n\n        \n    \n                At least 102 Palestinians have been killed by Israel since the new Prime Minister Gadi Eisenkot took office on 10 December, according to an online tracker.\n\n",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took",
+        "https://www.middleeasteye.net/news/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took-office"
+      ]
+    },
+    {
+      "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "countries": [
+        "Nigeria"
+      ],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "countries": [],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "A number of people died during a crowd surge before a stadium concert in Yaound\u00e9, officials say.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Love Is Blind South Africa fuels debate over paying bride prices",
       "countries": [
         "South Africa"
       ],
@@ -13,24 +72,24 @@
         "Europe"
       ],
       "outlets": 2,
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "DR Congo floods kill at least 115 in Kinshasa",
+      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "countries": [],
       "regions": [
         "Africa",
         "Europe"
       ],
       "outlets": 2,
-      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
@@ -62,7 +121,7 @@
       ]
     },
     {
-      "headline": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
+      "headline": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
       "countries": [
         "Singapore"
       ],
@@ -70,47 +129,24 @@
         "Asia"
       ],
       "outlets": 1,
-      "summary": "At the helm of Casa Holdings, the second-generation entrepreneur is bringing together the group\u2019s home appliance and building materials businesses while making a bigger push into online retail.",
+      "summary": "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said.",
       "links": [
-        "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146"
+        "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
       ]
     },
     {
-      "headline": "Her three children were national ju-jitsu athletes \u2013 so this mother became one herself at 41 to support them",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Luo Ling Ling took up ju-jitsu after a health scare and introduced her children to the sport. When she could not accompany her injured son into the warm-up area at a competition, she decided to become more than a spectator. The mother of four has since won 20 medals for Singapore.",
-      "links": [
-        "https://www.channelnewsasia.com/lifestyle/women/singapore-mum-ju-jitsu-national-athlete-6650191"
-      ]
-    },
-    {
-      "headline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+      "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "countries": [
-        "Singapore"
+        "Turkey",
+        "Israel"
       ],
       "regions": [
-        "Asia"
+        "Europe"
       ],
       "outlets": 1,
-      "summary": "Immigration officers had to clear travellers manually after a major system outage affected almost all of Malaysia\u2019s 114 immigration checkpoints on Saturday morning.",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "links": [
-        "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
-      ]
-    },
-    {
-      "headline": "'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "A recent government report found that satisfaction with point-to-point transport has declined among people with disabilities, with those who spoke to CNA citing rising fares, inaccessible apps and unhelpful drivers.",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531"
+        "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
@@ -128,43 +164,17 @@
       ]
     },
     {
-      "headline": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
+      "headline": "Could drink makers switch to cartons? Beverage container return scheme puts packaging in spotlight",
       "countries": [],
       "regions": [
-        "Africa"
+        "Asia"
       ],
       "outlets": 1,
-      "summary": "[SADC] The Southern African Development Community Administrative Tribunal (SADCAT) marked a significant milestone with a Retirement and Swearing-in Ceremony held at the Industrial Court in Gaborone, Botswana, on 30 November 2026. The event honoured six outgoing Justices for their distinguished servi",
+      "summary": "Drink cartons may not be better for the environment than plastic bottles or metal cans, but they are not subject to a 10-cent deposit fee.",
       "links": [
-        "https://allafrica.com/stories/202612010304.html"
-      ]
-    },
-    {
-      "headline": "Nigeria: Nigerian Court Upholds Annulment of Opposition Figure Atiku's Presidential Nomination",
-      "countries": [
-        "Nigeria"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[RFI] Nigeria's Court of Appeal has upheld a ruling that annulled the nomination of former Vice President Atiku Abubakar as his party's presidential candidate, casting further doubt on his participation in the election less than a month away.",
-      "links": [
-        "https://allafrica.com/stories/202612240180.html"
-      ]
-    },
-    {
-      "headline": "West Africa: Ambassador Guangli Applauds Algeria's Leading Role in Sahel Security, Stability",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Algerie Presse Service] The Ambassador of the People's Republic of China to Algeria, Dong Guangli, on Wednesday praised Algeria's indispensable role in promoting security and stability in the Sahel, describing the release of the six Chinese hostages as \"an embodiment of the deep cooperation\" betwee",
-      "links": [
-        "https://allafrica.com/stories/202612240387.html"
+        "https://www.channelnewsasia.com/singapore/bcrs-drink-container-carton-6736326"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-26 (extractive mode)\n\n* South African influencer Sbahle Mpisane, 33, found dead in Johannesburg (BBC News, 2 outlets)\n* DR Congo floods kill at least 115 in Kinshasa (BBC News, 2 outlets)\n* Nigeria: Kebbi Government Condemns Killing Of APC Supporter In Gulma, Accuses ADC Supporters Of Political Murder, Demands Immediate Justice (AllAfrica News: Latest, 1 outlets)\n* South Africa: Six Killed by Lightning During Football Match in Limpopo - South African News Briefs - December 24, 2026 (AllAfrica News: Latest, 1 outlets)\n* His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction (Latest News, 1 outlets)\n* Her three children were national ju-jitsu athletes \u2013 so this mother became one herself at 41 to support them (Latest News, 1 outlets)\n* Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border (Latest News, 1 outlets)\n* 'They hang up and cancel the ride': Why getting around is still a struggle for people with disabilities (Latest News, 1 outlets)\n* South Africa: Police Follow Leads After Shauwn Mkhize's Influencer Stepdaughter Is Murdered in Joburg (AllAfrica News: Latest, 1 outlets)\n* Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members (AllAfrica News: Latest, 1 outlets)\n* Nigeria: Nigerian Court Upholds Annulment of Opposition Figure Atiku's Presidential Nomination (AllAfrica News: Latest, 1 outlets)\n* West Africa: Ambassador Guangli Applauds Algeria's Leading Role in Sahel Security, Stability (AllAfrica News: Latest, 1 outlets)"
+  "narrative": "State of the World - 2026-12-27 (extractive mode)\n\n* Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says (Section Feed, 2 outlets)\n* Over 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office (Section Feed, 2 outlets)\n* Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria (BBC News, 2 outlets)\n* People killed in crush at Cameroon stadium before Tiakola concert (BBC News, 2 outlets)\n* Love Is Blind South Africa fuels debate over paying bride prices (BBC News, 2 outlets)\n* Boko Haram kills 56 Chad soldiers near Niger border, army says (BBC News, 2 outlets)\n* Nigeria: Kebbi Government Condemns Killing Of APC Supporter In Gulma, Accuses ADC Supporters Of Political Murder, Demands Immediate Justice (AllAfrica News: Latest, 1 outlets)\n* South Africa: Six Killed by Lightning During Football Match in Limpopo - South African News Briefs - December 24, 2026 (AllAfrica News: Latest, 1 outlets)\n* Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA (Latest News, 1 outlets)\n* Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC (BBC News, 1 outlets)\n* South Africa: Police Follow Leads After Shauwn Mkhize's Influencer Stepdaughter Is Murdered in Joburg (AllAfrica News: Latest, 1 outlets)\n* Could drink makers switch to cartons? Beverage container return scheme puts packaging in spotlight (Latest News, 1 outlets)"
 }
