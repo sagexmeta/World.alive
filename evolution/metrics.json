@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-08-15T07:20:25.499843+00:00",
-    "items_fetched": 112,
-    "clusters": 110,
-    "regions_covered": [
-      "Africa",
-      "Americas",
-      "Asia",
-      "Europe",
-      "Middle East"
-    ],
-    "digest_words": 235,
-    "email_sent": true,
-    "sibling_reachable": true,
-    "sentiment_enriched": true
-  },
-  {
     "timestamp": "2026-08-16T07:22:09.322186+00:00",
     "items_fetched": 113,
     "clusters": 110,
@@ -1435,6 +1419,22 @@
       "Middle East"
     ],
     "digest_words": 244,
+    "email_sent": false,
+    "sibling_reachable": true,
+    "sentiment_enriched": true
+  },
+  {
+    "timestamp": "2026-12-29T07:01:59.601993+00:00",
+    "items_fetched": 126,
+    "clusters": 121,
+    "regions_covered": [
+      "Africa",
+      "Americas",
+      "Asia",
+      "Europe",
+      "Middle East"
+    ],
+    "digest_words": 239,
     "email_sent": false,
     "sibling_reachable": true,
     "sentiment_enriched": true
