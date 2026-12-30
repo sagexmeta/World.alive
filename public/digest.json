@@ -1,141 +1,27 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-29T07:01:59.601360+00:00",
-  "digest_words": 239,
+  "generated_at": "2026-12-30T07:02:10.995519+00:00",
+  "digest_words": 256,
   "clusters": [
     {
-      "headline": "Israel to promote children's mental health at Unicef after killing nearly 22,000 children in Gaza",
+      "headline": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
       "countries": [
-        "Israel"
+        "Nigeria",
+        "Ukraine"
       ],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 2,
-      "summary": "\n\n  \n      \n      \nIsrael to promote children's mental health at Unicef after killing nearly 22,000 children in Gaza\n\n    \n    \n\n        \n    \n                \n\nIsrael&nbsp;is set to join the governing board of the United Nations children's agency and promote children's mental health, despite its mi",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000",
-        "https://www.middleeasteye.net/news/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000-children-gaza"
-      ]
-    },
-    {
-      "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "countries": [],
       "regions": [
         "Africa",
         "Europe"
       ],
       "outlets": 2,
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "Serbia's student-led movement declares victory in presidential election",
-      "countries": [],
-      "regions": [
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
-      ]
-    },
-    {
-      "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "countries": [],
-      "regions": [
-        "Africa",
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "UKMTO: Tanker struck by 'unknown projectile' in Hormuz",
-      "countries": [],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 2,
-      "summary": "\n\n  \n      \n      \nUKMTO: Tanker struck by 'unknown projectile' in Hormuz\n\n    \n    \n\n        \n    \n                A tanker completing an outbound transit through the Strait of Hormuz was struck by an \"unknown projectile\" east of Kumzar, Oman, on Monday, the United Kingdom Maritime Trade Operations",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz",
-        "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-unknown-projectile-hormuz-ukmto"
-      ]
-    },
-    {
-      "headline": "A Hot Hideout to close first outlet at NTU in January as it has 'outgrown' space, new outlet in nearby mall opening",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "The upcoming closure was announced in a social media post on Monday (Dec 28).",
-      "links": [
-        "https://www.channelnewsasia.com/lifestyle/dining/hot-hideout-ntu-closure-january-2027-6740711"
-      ]
-    },
-    {
-      "headline": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[WFP] In addition to the boats, the WFP-managed Logistics Cluster has also pre-positioned 18,000 litres of fuel and 10 mobile storage units across 12 flood-prone locations, including Beledweyne and Jowhar.",
-      "links": [
-        "https://allafrica.com/stories/202612290078.html"
-      ]
-    },
-    {
-      "headline": "UMNO president Zahid not returning as DPM, offered role as minister in Prime Minister\u2019s Department: Anwar",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "UMNO president Ahmad Zahid Hamidi will have to take a fresh oath of office if he accepts the offer, as his previous resignation was accepted more than a week ago, says Prime Minister Anwar Ibrahim.",
-      "links": [
-        "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501"
-      ]
-    },
-    {
-      "headline": "Palestinian detainee hospitalized after stabbing by Israeli soldiers during arrest, local media reports",
-      "countries": [
-        "Israel"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "outlets": 1,
-      "summary": "\n\n  \n      \n      \nPalestinian detainee hospitalized after stabbing by Israeli soldiers during arrest, local media reports\n\n    \n    \n\n        \n    \n                Israeli forces transferred Palestinian detainee Sajid al-Far to a hospital on Monday after his health deteriorated from wounds which he",
-      "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-detainee-hospitalized-after-stabbing-israeli-soldiers-during"
-      ]
-    },
-    {
-      "headline": "CNA Explains: What are agentic offensive frameworks and how are they used as weapons in cyberattacks?",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Singapore recently pointed to ARTEX, CyberStrikeAI and Cairn as AI-enabled tools that were involved in a recent spate of data breaches. Experts tell CNA how they work.&nbsp;",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/agentic-offensive-frameworks-ai-hack-cyberattack-6740691"
-      ]
-    },
-    {
-      "headline": "South Africa: Gauteng Braced for Severe Thunderstorms - South African News Briefs - December 29, 2026",
+      "headline": "South Africa: South Africa Struggles to Solve Its Murder Cases - South African News Briefs - December 30, 2026",
       "countries": [
         "South Africa"
       ],
@@ -145,23 +31,133 @@
       "outlets": 1,
       "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612290135.html"
+        "https://allafrica.com/stories/202612300101.html"
       ]
     },
     {
-      "headline": "Singaporean actor Ayden Sng named world's second most handsome face in 2026; Glenn Yong ranks 49th",
+      "headline": "Nigeria: Tinubu Acknowledges Nigeria Borrowed More Under His Administration, Pledges to Reduce Debt in 2027",
       "countries": [
-        "Singapore"
+        "Nigeria"
       ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Premium Times] \"As of June 2026, total public debt stood at one hundred and sixty-six point seven nine trillion naira, about thirty five point five per cent of GDP. In dollar terms, it has risen by less than ten billion US dollars since I assumed office in May 2023.\"",
+      "links": [
+        "https://allafrica.com/stories/202612300069.html"
+      ]
+    },
+    {
+      "headline": "Viral pasta stall Bronzo opens at The Food Place in Tanglin Mall \u2013 some dishes priced slightly higher",
+      "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "On Monday (Dec 28), the independent online platform TC Candler published the latest editions of its signature \"100 Most Handsome Faces\" and \"100 Most Beautiful Faces\" lists.",
+      "summary": "The Bukit Timah hawkers say higher mall overheads drove the price bump at Food Republic\u2019s new food court, though their original stall remains open.",
       "links": [
-        "https://www.channelnewsasia.com/lifestyle/entertainment/ayden-sng-glenn-yong-tc-candler-most-handsome-face-2026-6740686"
+        "https://www.channelnewsasia.com/lifestyle/dining/viral-pasta-bronzo-tanglin-mall-6742216"
+      ]
+    },
+    {
+      "headline": "Nigeria: CPPE Projects 5.5% GDP Growth in 2027, Tasks Govt On Productivity, Welfare Oriented Reform",
+      "countries": [
+        "Nigeria"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[This Day] The Centre for the Promotion of Private Enterprise (CPPE), has projected that Nigeria's Gross Domestic Product (GDP) would experience \"further acceleration in growth, with the potential to approach 5.5 per cent by the final quarter of 2027.\"",
+      "links": [
+        "https://allafrica.com/stories/202612300099.html"
+      ]
+    },
+    {
+      "headline": "Cote d'Ivoire: C&#xf4;te d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[RFI] C&#xf4;te d'Ivoire is set to begin deploying a contingent of 750 soldiers to Haiti on Tuesday as part of a UN-backed multinational force tasked with tackling gang violence in the Caribbean nation - marking the Ivorian armed forces' first operational deployment outside Africa.",
+      "links": [
+        "https://allafrica.com/stories/202612290165.html"
+      ]
+    },
+    {
+      "headline": "Gucci owner Kering\u2019s CEO calls luxury customers \u2018crazies\u2019 and says they are milked like cows",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Luca de Meo\u2019s remarks at a Gucci town hall come as the French luxury group battles to win back wealthy shoppers and revive the fortunes of its biggest fashion label.",
+      "links": [
+        "https://www.channelnewsasia.com/luxury/obsessions/gucci-kering-ceo-luxury-customers-crazies-6742376"
+      ]
+    },
+    {
+      "headline": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+      "countries": [],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 1,
+      "summary": "\n\n  \n      \n      \nDeath toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry\n\n    \n    \n\n        \n    \n                The death toll from a Saudi air strike on the Red Sea port city of Mocha near the Bab el-Mandeb Strait has risen to 37, according to Yemen's health",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll"
+      ]
+    },
+    {
+      "headline": "Hong Kong train station partially closed after bomb squad called in over suspicious luggage",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Following investigations by the police's bomb disposal squad, the luggage had contained two power banks, according to local media.",
+      "links": [
+        "https://www.channelnewsasia.com/east-asia/hong-kong-kowloon-tong-train-station-mtr-suspicious-luggage-bomb-squad-6742521"
+      ]
+    },
+    {
+      "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Information reports",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "",
+      "links": [
+        "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+      ]
+    },
+    {
+      "headline": "Hong Kong\u2019s fine for ex-HKMA chief\u2019s fintech start-up thwarts firm\u2019s stablecoin ambitions",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "The Hong Kong Monetary Authority (HKMA) has fined RD Wallet Technologies, a fintech start-up founded by the regulator\u2019s former chief executive Norman Chan Tak-lam, underscoring the high compliance bar facing the city\u2019s digital asset firms.\nThe HKMA said on Monday that it had ordered RD Wallet to pay",
+      "links": [
+        "https://www.scmp.com/business/article/3379752/hong-kongs-fine-ex-hkma-chiefs-fintech-start-thwarts-firms-stablecoin-ambitions"
+      ]
+    },
+    {
+      "headline": "Sudan: Sudan Warns UN Agencies Against Cutting Aid to Refugees in Al-Gaddaref and Kassala",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[SNA] Khartoum (SUNA) - The Ministry of Foreign Affairs and International Cooperation has warned relevant United Nations agencies of the humanitarian and security repercussions of reducing assistance to refugees in Al-Gaddaref and Kassala states. It called for the release of outstanding food rations",
+      "links": [
+        "https://allafrica.com/stories/202612300066.html"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-29 (extractive mode)\n\n* Israel to promote children's mental health at Unicef after killing nearly 22,000 children in Gaza (Section Feed, 2 outlets)\n* UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict (BBC News, 2 outlets)\n* Serbia's student-led movement declares victory in presidential election (BBC News, 2 outlets)\n* Organisers detained after 21 die at Tiakola concert crush in Cameroon (BBC News, 2 outlets)\n* UKMTO: Tanker struck by 'unknown projectile' in Hormuz (Section Feed, 2 outlets)\n* A Hot Hideout to close first outlet at NTU in January as it has 'outgrown' space, new outlet in nearby mall opening (Latest News, 1 outlets)\n* Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access (AllAfrica News: Latest, 1 outlets)\n* UMNO president Zahid not returning as DPM, offered role as minister in Prime Minister\u2019s Department: Anwar (Latest News, 1 outlets)\n* Palestinian detainee hospitalized after stabbing by Israeli soldiers during arrest, local media reports (Section Feed, 1 outlets)\n* CNA Explains: What are agentic offensive frameworks and how are they used as weapons in cyberattacks? (Latest News, 1 outlets)\n* South Africa: Gauteng Braced for Severe Thunderstorms - South African News Briefs - December 29, 2026 (AllAfrica News: Latest, 1 outlets)\n* Singaporean actor Ayden Sng named world's second most handsome face in 2026; Glenn Yong ranks 49th (Latest News, 1 outlets)"
+  "narrative": "State of the World - 2026-12-30 (extractive mode)\n\n* Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News, 2 outlets)\n* South Africa: South Africa Struggles to Solve Its Murder Cases - South African News Briefs - December 30, 2026 (AllAfrica News: Latest, 1 outlets)\n* Nigeria: Tinubu Acknowledges Nigeria Borrowed More Under His Administration, Pledges to Reduce Debt in 2027 (AllAfrica News: Latest, 1 outlets)\n* Viral pasta stall Bronzo opens at The Food Place in Tanglin Mall \u2013 some dishes priced slightly higher (Latest News, 1 outlets)\n* Nigeria: CPPE Projects 5.5% GDP Growth in 2027, Tasks Govt On Productivity, Welfare Oriented Reform (AllAfrica News: Latest, 1 outlets)\n* Cote d'Ivoire: C&#xf4;te d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs (AllAfrica News: Latest, 1 outlets)\n* Gucci owner Kering\u2019s CEO calls luxury customers \u2018crazies\u2019 and says they are milked like cows (Latest News, 1 outlets)\n* Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry (Section Feed, 1 outlets)\n* Hong Kong train station partially closed after bomb squad called in over suspicious luggage (Latest News, 1 outlets)\n* Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Information reports (Latest News, 1 outlets)\n* Hong Kong\u2019s fine for ex-HKMA chief\u2019s fintech start-up thwarts firm\u2019s stablecoin ambitions (News - South China Morning Post, 1 outlets)\n* Sudan: Sudan Warns UN Agencies Against Cutting Aid to Refugees in Al-Gaddaref and Kassala (AllAfrica News: Latest, 1 outlets)"
 }
