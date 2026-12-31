@@ -1,27 +1,81 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-30T07:02:10.995519+00:00",
-  "digest_words": 256,
+  "generated_at": "2026-12-31T07:01:58.563259+00:00",
+  "digest_words": 231,
   "clusters": [
     {
-      "headline": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "headline": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
       "countries": [
-        "Nigeria",
-        "Ukraine"
+        "Israel"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "\n\n  \n      \n      \nUS Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role\n\n    \n    \n\n        \n    \n                Pennsylvania Democratic Senator and staunch Israel backer John Fetterman has nabbed a coveted spot on the Senate Foreign Relations Committee this week, as the par",
+      "links": [
+        "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0",
+        "https://www.middleeasteye.net/news/us-senate-staunch-pro-israel-anti-iran-hawk-john-fetterman-lands-critical-foreign-policy-role"
+      ]
+    },
+    {
+      "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "countries": [],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "countries": [],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "countries": [
+        "Nigeria"
       ],
       "regions": [
         "Africa",
         "Europe"
       ],
       "outlets": 2,
-      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "headline": "South Africa: South Africa Struggles to Solve Its Murder Cases - South African News Briefs - December 30, 2026",
+      "headline": "Malawi: Mutharika's Economic Report Card - Cheaper Borrowing and Falling Inflation, but Forex Still a Nightmare",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Nyasa Times] President Peter Mutharika speaks to the nation on Thursday, and his government intends to use the occasion to argue that the recovery has begun.",
+      "links": [
+        "https://allafrica.com/stories/202612310125.html"
+      ]
+    },
+    {
+      "headline": "South Africa: Gauteng Health Pressed Over Medicine Shortages - South African News Briefs - December 31, 2026",
       "countries": [
         "South Africa"
       ],
@@ -31,133 +85,83 @@
       "outlets": 1,
       "summary": "[allAfrica]",
       "links": [
-        "https://allafrica.com/stories/202612300101.html"
+        "https://allafrica.com/stories/202612310169.html"
       ]
     },
     {
-      "headline": "Nigeria: Tinubu Acknowledges Nigeria Borrowed More Under His Administration, Pledges to Reduce Debt in 2027",
-      "countries": [
-        "Nigeria"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Premium Times] \"As of June 2026, total public debt stood at one hundred and sixty-six point seven nine trillion naira, about thirty five point five per cent of GDP. In dollar terms, it has risen by less than ten billion US dollars since I assumed office in May 2023.\"",
-      "links": [
-        "https://allafrica.com/stories/202612300069.html"
-      ]
-    },
-    {
-      "headline": "Viral pasta stall Bronzo opens at The Food Place in Tanglin Mall \u2013 some dishes priced slightly higher",
+      "headline": "New school bus fuel surcharge mechanism to kick in from January, starting with about 50 primary schools",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "The Bukit Timah hawkers say higher mall overheads drove the price bump at Food Republic\u2019s new food court, though their original stall remains open.",
+      "summary": "Bus operators on existing contracts will be allowed to impose a 19 per cent fuel surcharge from January to March 2027, reflecting fluctuations in diesel prices.",
       "links": [
-        "https://www.channelnewsasia.com/lifestyle/dining/viral-pasta-bronzo-tanglin-mall-6742216"
+        "https://www.channelnewsasia.com/singapore/school-bus-fares-fuel-surcharge-primary-schools-6744356"
       ]
     },
     {
-      "headline": "Nigeria: CPPE Projects 5.5% GDP Growth in 2027, Tasks Govt On Productivity, Welfare Oriented Reform",
-      "countries": [
-        "Nigeria"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[This Day] The Centre for the Promotion of Private Enterprise (CPPE), has projected that Nigeria's Gross Domestic Product (GDP) would experience \"further acceleration in growth, with the potential to approach 5.5 per cent by the final quarter of 2027.\"",
-      "links": [
-        "https://allafrica.com/stories/202612300099.html"
-      ]
-    },
-    {
-      "headline": "Cote d'Ivoire: C&#xf4;te d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[RFI] C&#xf4;te d'Ivoire is set to begin deploying a contingent of 750 soldiers to Haiti on Tuesday as part of a UN-backed multinational force tasked with tackling gang violence in the Caribbean nation - marking the Ivorian armed forces' first operational deployment outside Africa.",
-      "links": [
-        "https://allafrica.com/stories/202612290165.html"
-      ]
-    },
-    {
-      "headline": "Gucci owner Kering\u2019s CEO calls luxury customers \u2018crazies\u2019 and says they are milked like cows",
+      "headline": "About 2,100 clients have potentially identifiable data in Action for AIDS system amid suspected breach",
       "countries": [],
       "regions": [
         "Asia"
       ],
       "outlets": 1,
-      "summary": "Luca de Meo\u2019s remarks at a Gucci town hall come as the French luxury group battles to win back wealthy shoppers and revive the fortunes of its biggest fashion label.",
+      "summary": "AfA said the potentially identifiable data on the 2,100 people include mobile phone numbers and email addresses, but its remaining client records do not contain such identifying information.",
       "links": [
-        "https://www.channelnewsasia.com/luxury/obsessions/gucci-kering-ceo-luxury-customers-crazies-6742376"
+        "https://www.channelnewsasia.com/singapore/action-aids-singapore-suspected-data-breach-6744336"
       ]
     },
     {
-      "headline": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+      "headline": "Malawi: Malawi Turns to Zambia for $90m Maize Deal As Forex and Food Security Questions Resurface",
       "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Nyasa Times] Malawi has once again turned to Zambia to secure maize, signing a $90 million deal for 230,000 metric tonnes as the country struggles to find enough supplies locally.",
+      "links": [
+        "https://allafrica.com/stories/202612310042.html"
+      ]
+    },
+    {
+      "headline": "Guinea Bissau: Seven Suspects, Including Ex-Spy Chief, Named in Guinea-Bissau Rapper's Murder",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[allAfrica] Guinea-Bissau prosecutors have identified seven suspects, including former national intelligence chief Braima Sambu, in the murder of rapper and political activist Vigario Luis Balanta, who was beaten to death in March. The suspects, including soldiers and a police officer, have been sum",
+      "links": [
+        "https://allafrica.com/stories/202612300105.html"
+      ]
+    },
+    {
+      "headline": "Africa: A New Architecture For Cross-Border Payments - Opportunities For African Business",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[InfoWire] African countries are actively building out international payment infrastructure that makes use of digital financial instruments, a trend gaining weight as the continent's trade with China, the United States and the European Union expands. Russian fintech company A7, together with HSE Uni",
+      "links": [
+        "https://allafrica.com/stories/202612280257.html"
+      ]
+    },
+    {
+      "headline": "Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house",
+      "countries": [
+        "Israel"
+      ],
       "regions": [
         "Middle East"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \nDeath toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry\n\n    \n    \n\n        \n    \n                The death toll from a Saudi air strike on the Red Sea port city of Mocha near the Bab el-Mandeb Strait has risen to 37, according to Yemen's health",
+      "summary": "\n\n  \n      \n      \nTwo Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house\n\n    \n    \n\n        \n    \n                Two Palestinians were killed, and nine others were wounded when an Israeli helicopter bombed a house in the Bureij refugee camp in central Gaza on Wed",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll"
-      ]
-    },
-    {
-      "headline": "Hong Kong train station partially closed after bomb squad called in over suspicious luggage",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Following investigations by the police's bomb disposal squad, the luggage had contained two power banks, according to local media.",
-      "links": [
-        "https://www.channelnewsasia.com/east-asia/hong-kong-kowloon-tong-train-station-mtr-suspicious-luggage-bomb-squad-6742521"
-      ]
-    },
-    {
-      "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Information reports",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "",
-      "links": [
-        "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
-      ]
-    },
-    {
-      "headline": "Hong Kong\u2019s fine for ex-HKMA chief\u2019s fintech start-up thwarts firm\u2019s stablecoin ambitions",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "The Hong Kong Monetary Authority (HKMA) has fined RD Wallet Technologies, a fintech start-up founded by the regulator\u2019s former chief executive Norman Chan Tak-lam, underscoring the high compliance bar facing the city\u2019s digital asset firms.\nThe HKMA said on Monday that it had ordered RD Wallet to pay",
-      "links": [
-        "https://www.scmp.com/business/article/3379752/hong-kongs-fine-ex-hkma-chiefs-fintech-start-thwarts-firms-stablecoin-ambitions"
-      ]
-    },
-    {
-      "headline": "Sudan: Sudan Warns UN Agencies Against Cutting Aid to Refugees in Al-Gaddaref and Kassala",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[SNA] Khartoum (SUNA) - The Ministry of Foreign Affairs and International Cooperation has warned relevant United Nations agencies of the humanitarian and security repercussions of reducing assistance to refugees in Al-Gaddaref and Kassala states. It called for the release of outstanding food rations",
-      "links": [
-        "https://allafrica.com/stories/202612300066.html"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-30 (extractive mode)\n\n* Ukrainian pilot among four killed in plane crash near Nigerian airport (BBC News, 2 outlets)\n* South Africa: South Africa Struggles to Solve Its Murder Cases - South African News Briefs - December 30, 2026 (AllAfrica News: Latest, 1 outlets)\n* Nigeria: Tinubu Acknowledges Nigeria Borrowed More Under His Administration, Pledges to Reduce Debt in 2027 (AllAfrica News: Latest, 1 outlets)\n* Viral pasta stall Bronzo opens at The Food Place in Tanglin Mall \u2013 some dishes priced slightly higher (Latest News, 1 outlets)\n* Nigeria: CPPE Projects 5.5% GDP Growth in 2027, Tasks Govt On Productivity, Welfare Oriented Reform (AllAfrica News: Latest, 1 outlets)\n* Cote d'Ivoire: C&#xf4;te d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs (AllAfrica News: Latest, 1 outlets)\n* Gucci owner Kering\u2019s CEO calls luxury customers \u2018crazies\u2019 and says they are milked like cows (Latest News, 1 outlets)\n* Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry (Section Feed, 1 outlets)\n* Hong Kong train station partially closed after bomb squad called in over suspicious luggage (Latest News, 1 outlets)\n* Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Information reports (Latest News, 1 outlets)\n* Hong Kong\u2019s fine for ex-HKMA chief\u2019s fintech start-up thwarts firm\u2019s stablecoin ambitions (News - South China Morning Post, 1 outlets)\n* Sudan: Sudan Warns UN Agencies Against Cutting Aid to Refugees in Al-Gaddaref and Kassala (AllAfrica News: Latest, 1 outlets)"
+  "narrative": "State of the World - 2026-12-31 (extractive mode)\n\n* US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role (Section Feed, 2 outlets)\n* Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News, 2 outlets)\n* Bishop says more than 30 Christians beheaded in Mozambique (BBC News, 2 outlets)\n* Co-pilot who survived Nigeria plane crash dies in hospital (BBC News, 2 outlets)\n* Malawi: Mutharika's Economic Report Card - Cheaper Borrowing and Falling Inflation, but Forex Still a Nightmare (AllAfrica News: Latest, 1 outlets)\n* South Africa: Gauteng Health Pressed Over Medicine Shortages - South African News Briefs - December 31, 2026 (AllAfrica News: Latest, 1 outlets)\n* New school bus fuel surcharge mechanism to kick in from January, starting with about 50 primary schools (Latest News, 1 outlets)\n* About 2,100 clients have potentially identifiable data in Action for AIDS system amid suspected breach (Latest News, 1 outlets)\n* Malawi: Malawi Turns to Zambia for $90m Maize Deal As Forex and Food Security Questions Resurface (AllAfrica News: Latest, 1 outlets)\n* Guinea Bissau: Seven Suspects, Including Ex-Spy Chief, Named in Guinea-Bissau Rapper's Murder (AllAfrica News: Latest, 1 outlets)\n* Africa: A New Architecture For Cross-Border Payments - Opportunities For African Business (AllAfrica News: Latest, 1 outlets)\n* Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house (Section Feed, 1 outlets)"
 }
