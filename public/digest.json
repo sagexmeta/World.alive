@@ -1,21 +1,51 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2026-12-31T07:01:58.563259+00:00",
-  "digest_words": 231,
+  "generated_at": "2027-01-01T07:02:18.387230+00:00",
+  "digest_words": 236,
   "clusters": [
     {
-      "headline": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role",
+      "headline": "South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
       "countries": [
-        "Israel"
+        "United States",
+        "South Africa"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 2,
+      "summary": "[allAfrica] U.S. President Donald Trump has signed an order removing South Africa and Rwanda from the African Growth and Opportunity Act (AGOA), ending their duty-free access to the US market from 1 January 2027.",
+      "links": [
+        "https://allafrica.com/stories/202612310203.html",
+        "https://allafrica.com/stories/202612310433.html"
+      ]
+    },
+    {
+      "headline": "Former Liberia vice-president ordered back to prison over drug charges",
+      "countries": [],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "outlets": 2,
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Iran warns it is 'locked and loaded' as US weighs renewed attacks",
+      "countries": [
+        "Iran"
       ],
       "regions": [
         "Middle East"
       ],
       "outlets": 2,
-      "summary": "\n\n  \n      \n      \nUS Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role\n\n    \n    \n\n        \n    \n                Pennsylvania Democratic Senator and staunch Israel backer John Fetterman has nabbed a coveted spot on the Senate Foreign Relations Committee this week, as the par",
+      "summary": "\n\n  \n      \n      \nIran warns it is 'locked and loaded' as US weighs renewed attacks\n\n    \n    \n\n        \n    \n                Iranian&nbsp;Foreign Minister Abbas Araghchi warned on Thursday that the Islamic Republic is \"locked and loaded\", following a New York Times (NYT) report saying&nbsp;US&nbsp",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0",
-        "https://www.middleeasteye.net/news/us-senate-staunch-pro-israel-anti-iran-hawk-john-fetterman-lands-critical-foreign-policy-role"
+        "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
+        "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks"
       ]
     },
     {
@@ -33,49 +63,31 @@
       ]
     },
     {
-      "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "headline": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing",
       "countries": [],
       "regions": [
-        "Africa",
-        "Europe"
+        "Asia"
       ],
-      "outlets": 2,
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "outlets": 1,
+      "summary": "The theft of our personal information can leave us vulnerable long after a data breach, says cybersecurity expert Steven Ng.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+        "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481"
       ]
     },
     {
-      "headline": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "countries": [
-        "Nigeria"
-      ],
-      "regions": [
-        "Africa",
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Malawi: Mutharika's Economic Report Card - Cheaper Borrowing and Falling Inflation, but Forex Still a Nightmare",
+      "headline": "Uganda: I Agree With President Museveni, Uganda Cannot Industrialise By Exporting Raw Agricultural Produce",
       "countries": [],
       "regions": [
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[Nyasa Times] President Peter Mutharika speaks to the nation on Thursday, and his government intends to use the occasion to argue that the recovery has begun.",
+      "summary": "[Nile Post] President Yoweri Museveni's end-of-year address to the nation on December 30, 2026, reinforced an economic principle that I have consistently advocated for: Uganda must move beyond producing agricultural raw materials and become a country that processes, manufactures and adds value to wh",
       "links": [
-        "https://allafrica.com/stories/202612310125.html"
+        "https://allafrica.com/stories/202612310407.html"
       ]
     },
     {
-      "headline": "South Africa: Gauteng Health Pressed Over Medicine Shortages - South African News Briefs - December 31, 2026",
+      "headline": "South Africa: 'Worse Than Crisis Point' - Hospitals Face January Blood Shortages As Festive Trauma Surges",
       "countries": [
         "South Africa"
       ],
@@ -83,85 +95,78 @@
         "Africa"
       ],
       "outlets": 1,
-      "summary": "[allAfrica]",
+      "summary": "[Daily Maverick] With national blood supplies down to just three days -- and parts of the Eastern Cape and North West at a critical two -- the South African National Blood Service is urging donors to step forward.",
       "links": [
-        "https://allafrica.com/stories/202612310169.html"
+        "https://allafrica.com/stories/202612310436.html"
       ]
     },
     {
-      "headline": "New school bus fuel surcharge mechanism to kick in from January, starting with about 50 primary schools",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "Bus operators on existing contracts will be allowed to impose a 19 per cent fuel surcharge from January to March 2027, reflecting fluctuations in diesel prices.",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/school-bus-fares-fuel-surcharge-primary-schools-6744356"
-      ]
-    },
-    {
-      "headline": "About 2,100 clients have potentially identifiable data in Action for AIDS system amid suspected breach",
-      "countries": [],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "AfA said the potentially identifiable data on the 2,100 people include mobile phone numbers and email addresses, but its remaining client records do not contain such identifying information.",
-      "links": [
-        "https://www.channelnewsasia.com/singapore/action-aids-singapore-suspected-data-breach-6744336"
-      ]
-    },
-    {
-      "headline": "Malawi: Malawi Turns to Zambia for $90m Maize Deal As Forex and Food Security Questions Resurface",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Nyasa Times] Malawi has once again turned to Zambia to secure maize, signing a $90 million deal for 230,000 metric tonnes as the country struggles to find enough supplies locally.",
-      "links": [
-        "https://allafrica.com/stories/202612310042.html"
-      ]
-    },
-    {
-      "headline": "Guinea Bissau: Seven Suspects, Including Ex-Spy Chief, Named in Guinea-Bissau Rapper's Murder",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[allAfrica] Guinea-Bissau prosecutors have identified seven suspects, including former national intelligence chief Braima Sambu, in the murder of rapper and political activist Vigario Luis Balanta, who was beaten to death in March. The suspects, including soldiers and a police officer, have been sum",
-      "links": [
-        "https://allafrica.com/stories/202612300105.html"
-      ]
-    },
-    {
-      "headline": "Africa: A New Architecture For Cross-Border Payments - Opportunities For African Business",
-      "countries": [],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[InfoWire] African countries are actively building out international payment infrastructure that makes use of digital financial instruments, a trend gaining weight as the continent's trade with China, the United States and the European Union expands. Russian fintech company A7, together with HSE Uni",
-      "links": [
-        "https://allafrica.com/stories/202612280257.html"
-      ]
-    },
-    {
-      "headline": "Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house",
+      "headline": "Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living",
       "countries": [
-        "Israel"
+        "Indonesia"
       ],
       "regions": [
-        "Middle East"
+        "Asia"
       ],
       "outlets": 1,
-      "summary": "\n\n  \n      \n      \nTwo Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house\n\n    \n    \n\n        \n    \n                Two Palestinians were killed, and nine others were wounded when an Israeli helicopter bombed a house in the Bureij refugee camp in central Gaza on Wed",
+      "summary": "For generations, women in Indonesia\u2019s West Sulawesi have made a living collecting and selling river water. But the physically demanding tradition could soon disappear.",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central"
+        "https://www.channelnewsasia.com/asia/indonesia-women-water-gatherers-passauq-wai-sulawesi-6738436"
+      ]
+    },
+    {
+      "headline": "'I had to overcome my instincts as a mother': Inside a police crisis negotiator's two-decade journey",
+      "countries": [],
+      "regions": [
+        "Asia"
+      ],
+      "outlets": 1,
+      "summary": "Superintendent of Police Nur Sharon Mohd Zaini, a coordinator with the Crisis Negotiation Unit, tells CNA what it takes to help people in their darkest moments and the personal toll of the job.&nbsp;",
+      "links": [
+        "https://www.channelnewsasia.com/singapore/police-crisis-negotiation-unit-training-6741766"
+      ]
+    },
+    {
+      "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "countries": [
+        "Russia",
+        "Ukraine"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "outlets": 1,
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "links": [
+        "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "headline": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid",
+      "countries": [],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[Horn Diplomat] Hargeisa, Somaliland -- Somaliland's ruling Waddani Party on Thursday re-elected Hersi Ali Haji Hassan as its chairman, while President Abdirahman Mohamed Abdullahi (Irro) announced his intention to seek a second term in the 2029 presidential election.",
+      "links": [
+        "https://allafrica.com/stories/202612310437.html"
+      ]
+    },
+    {
+      "headline": "South Africa: President Ramaphosa Urges South Africans to Enter 2027 With Hope and Determination",
+      "countries": [
+        "South Africa"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "outlets": 1,
+      "summary": "[SAnews.gov.za] President Cyril Ramaphosa has urged South Africans to enter 2027 with hope and determination to advance economic and social progress in the country.",
+      "links": [
+        "https://allafrica.com/stories/202612310398.html"
       ]
     }
   ],
-  "narrative": "State of the World - 2026-12-31 (extractive mode)\n\n* US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role (Section Feed, 2 outlets)\n* Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News, 2 outlets)\n* Bishop says more than 30 Christians beheaded in Mozambique (BBC News, 2 outlets)\n* Co-pilot who survived Nigeria plane crash dies in hospital (BBC News, 2 outlets)\n* Malawi: Mutharika's Economic Report Card - Cheaper Borrowing and Falling Inflation, but Forex Still a Nightmare (AllAfrica News: Latest, 1 outlets)\n* South Africa: Gauteng Health Pressed Over Medicine Shortages - South African News Briefs - December 31, 2026 (AllAfrica News: Latest, 1 outlets)\n* New school bus fuel surcharge mechanism to kick in from January, starting with about 50 primary schools (Latest News, 1 outlets)\n* About 2,100 clients have potentially identifiable data in Action for AIDS system amid suspected breach (Latest News, 1 outlets)\n* Malawi: Malawi Turns to Zambia for $90m Maize Deal As Forex and Food Security Questions Resurface (AllAfrica News: Latest, 1 outlets)\n* Guinea Bissau: Seven Suspects, Including Ex-Spy Chief, Named in Guinea-Bissau Rapper's Murder (AllAfrica News: Latest, 1 outlets)\n* Africa: A New Architecture For Cross-Border Payments - Opportunities For African Business (AllAfrica News: Latest, 1 outlets)\n* Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house (Section Feed, 1 outlets)"
+  "narrative": "State of the World - 2027-01-01 (extractive mode)\n\n* South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact (AllAfrica News: Latest, 2 outlets)\n* Former Liberia vice-president ordered back to prison over drug charges (BBC News, 2 outlets)\n* Iran warns it is 'locked and loaded' as US weighs renewed attacks (Section Feed, 2 outlets)\n* Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News, 2 outlets)\n* Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing (Latest News, 1 outlets)\n* Uganda: I Agree With President Museveni, Uganda Cannot Industrialise By Exporting Raw Agricultural Produce (AllAfrica News: Latest, 1 outlets)\n* South Africa: 'Worse Than Crisis Point' - Hospitals Face January Blood Shortages As Festive Trauma Surges (AllAfrica News: Latest, 1 outlets)\n* Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living (Latest News, 1 outlets)\n* 'I had to overcome my instincts as a mother': Inside a police crisis negotiator's two-decade journey (Latest News, 1 outlets)\n* Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations (BBC News, 1 outlets)\n* Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid (AllAfrica News: Latest, 1 outlets)\n* South Africa: President Ramaphosa Urges South Africans to Enter 2027 With Hope and Determination (AllAfrica News: Latest, 1 outlets)"
 }
