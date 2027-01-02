@@ -1,172 +1,196 @@
 {
   "schema": "world-digest/news-exchange@1",
-  "generated_at": "2027-01-01T07:02:18.387230+00:00",
-  "digest_words": 236,
+  "generated_at": "2027-01-02T07:02:01.453933+00:00",
+  "digest_words": 305,
   "clusters": [
     {
-      "headline": "South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
+      "headline": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
       "countries": [
-        "United States",
-        "South Africa"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 2,
-      "summary": "[allAfrica] U.S. President Donald Trump has signed an order removing South Africa and Rwanda from the African Growth and Opportunity Act (AGOA), ending their duty-free access to the US market from 1 January 2027.",
-      "links": [
-        "https://allafrica.com/stories/202612310203.html",
-        "https://allafrica.com/stories/202612310433.html"
-      ]
-    },
-    {
-      "headline": "Former Liberia vice-president ordered back to prison over drug charges",
-      "countries": [],
-      "regions": [
-        "Africa",
-        "Europe"
-      ],
-      "outlets": 2,
-      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-      "links": [
-        "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "headline": "Iran warns it is 'locked and loaded' as US weighs renewed attacks",
-      "countries": [
+        "Israel",
         "Iran"
       ],
       "regions": [
+        "Africa",
         "Middle East"
       ],
       "outlets": 2,
-      "summary": "\n\n  \n      \n      \nIran warns it is 'locked and loaded' as US weighs renewed attacks\n\n    \n    \n\n        \n    \n                Iranian&nbsp;Foreign Minister Abbas Araghchi warned on Thursday that the Islamic Republic is \"locked and loaded\", following a New York Times (NYT) report saying&nbsp;US&nbsp",
+      "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
       "links": [
-        "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
-        "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks"
+        "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+        "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
       ]
     },
     {
-      "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "headline": "Brighton vs Manchester United: Premier League \u2013 teams, prediction, lineups",
       "countries": [],
       "regions": [
         "Africa",
-        "Europe"
+        "Middle East"
       ],
       "outlets": 2,
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-        "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+        "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
       ]
     },
     {
-      "headline": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing",
+      "headline": "Mamelodi Sundowns\u2019 Arthur Sales dies aged 24 after training-ground injury",
       "countries": [],
       "regions": [
-        "Asia"
+        "Africa",
+        "Middle East"
       ],
-      "outlets": 1,
-      "summary": "The theft of our personal information can leave us vulnerable long after a data breach, says cybersecurity expert Steven Ng.",
+      "outlets": 2,
+      "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
       "links": [
-        "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481"
+        "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+        "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss"
       ]
     },
     {
-      "headline": "Uganda: I Agree With President Museveni, Uganda Cannot Industrialise By Exporting Raw Agricultural Produce",
+      "headline": "France reels as \u2018unprecedented\u2019 Storm Eric leaves 550,000 without power",
+      "countries": [
+        "France"
+      ],
+      "regions": [
+        "Africa",
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "links": [
+        "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+        "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+      ]
+    },
+    {
+      "headline": "Lamine Yamal available for Barcelona derby after month out with injury",
       "countries": [],
       "regions": [
-        "Africa"
+        "Africa",
+        "Middle East"
       ],
-      "outlets": 1,
-      "summary": "[Nile Post] President Yoweri Museveni's end-of-year address to the nation on December 30, 2026, reinforced an economic principle that I have consistently advocated for: Uganda must move beyond producing agricultural raw materials and become a country that processes, manufactures and adds value to wh",
+      "outlets": 2,
+      "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
       "links": [
-        "https://allafrica.com/stories/202612310407.html"
+        "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+        "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss"
       ]
     },
     {
-      "headline": "South Africa: 'Worse Than Crisis Point' - Hospitals Face January Blood Shortages As Festive Trauma Surges",
-      "countries": [
-        "South Africa"
-      ],
-      "regions": [
-        "Africa"
-      ],
-      "outlets": 1,
-      "summary": "[Daily Maverick] With national blood supplies down to just three days -- and parts of the Eastern Cape and North West at a critical two -- the South African National Blood Service is urging donors to step forward.",
-      "links": [
-        "https://allafrica.com/stories/202612310436.html"
-      ]
-    },
-    {
-      "headline": "Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living",
-      "countries": [
-        "Indonesia"
-      ],
-      "regions": [
-        "Asia"
-      ],
-      "outlets": 1,
-      "summary": "For generations, women in Indonesia\u2019s West Sulawesi have made a living collecting and selling river water. But the physically demanding tradition could soon disappear.",
-      "links": [
-        "https://www.channelnewsasia.com/asia/indonesia-women-water-gatherers-passauq-wai-sulawesi-6738436"
-      ]
-    },
-    {
-      "headline": "'I had to overcome my instincts as a mother': Inside a police crisis negotiator's two-decade journey",
+      "headline": "Explosions rock Baghdad\u2019s Green Zone after strikes on PMF headquarters",
       "countries": [],
       "regions": [
-        "Asia"
+        "Africa",
+        "Middle East"
       ],
-      "outlets": 1,
-      "summary": "Superintendent of Police Nur Sharon Mohd Zaini, a coordinator with the Crisis Negotiation Unit, tells CNA what it takes to help people in their darkest moments and the personal toll of the job.&nbsp;",
+      "outlets": 2,
+      "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital\u2019s Green Zone",
       "links": [
-        "https://www.channelnewsasia.com/singapore/police-crisis-negotiation-unit-training-6741766"
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
       ]
     },
     {
-      "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "headline": "US-Israel strikes target Iran\u2019s supreme leader and other officials",
       "countries": [
-        "Russia",
-        "Ukraine"
+        "Israel",
+        "Iran"
       ],
       "regions": [
-        "Europe"
+        "Africa",
+        "Middle East"
       ],
-      "outlets": 1,
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "outlets": 2,
+      "summary": "Iran\u2019s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
       "links": [
-        "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+        "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss"
       ]
     },
     {
-      "headline": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid",
+      "headline": "US Media reports Israel tried to assassinate Iran\u2019s Supreme Leader",
+      "countries": [
+        "Israel",
+        "Iran"
+      ],
+      "regions": [
+        "Africa",
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran\u2019s Supreme Leader.",
+      "links": [
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+      ]
+    },
+    {
+      "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "countries": [
+        "Israel",
+        "Iran"
+      ],
+      "regions": [
+        "Africa",
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "links": [
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+      ]
+    },
+    {
+      "headline": "Uganda\u2019s Mount Elgon families fight to keep their land",
       "countries": [],
       "regions": [
-        "Africa"
+        "Africa",
+        "Middle East"
       ],
-      "outlets": 1,
-      "summary": "[Horn Diplomat] Hargeisa, Somaliland -- Somaliland's ruling Waddani Party on Thursday re-elected Hersi Ali Haji Hassan as its chairman, while President Abdirahman Mohamed Abdullahi (Irro) announced his intention to seek a second term in the 2029 presidential election.",
+      "outlets": 2,
+      "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
       "links": [
-        "https://allafrica.com/stories/202612310437.html"
+        "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+        "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss"
       ]
     },
     {
-      "headline": "South Africa: President Ramaphosa Urges South Africans to Enter 2027 With Hope and Determination",
+      "headline": "Eyewitness captures moment US-Israel strike hits Iran",
       "countries": [
-        "South Africa"
+        "Israel",
+        "Iran"
       ],
       "regions": [
-        "Africa"
+        "Africa",
+        "Middle East"
       ],
-      "outlets": 1,
-      "summary": "[SAnews.gov.za] President Cyril Ramaphosa has urged South Africans to enter 2027 with hope and determination to advance economic and social progress in the country.",
+      "outlets": 2,
+      "summary": "Eyewitness footage from Iran\u2019s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
       "links": [
-        "https://allafrica.com/stories/202612310398.html"
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss"
+      ]
+    },
+    {
+      "headline": "US and Israel attack Iran again: What we know so far",
+      "countries": [
+        "Israel",
+        "Iran"
+      ],
+      "regions": [
+        "Africa",
+        "Middle East"
+      ],
+      "outlets": 2,
+      "summary": "Israel reportedly tried to kill Iran&#039;s supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+      "links": [
+        "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+        "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
       ]
     }
   ],
-  "narrative": "State of the World - 2027-01-01 (extractive mode)\n\n* South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact (AllAfrica News: Latest, 2 outlets)\n* Former Liberia vice-president ordered back to prison over drug charges (BBC News, 2 outlets)\n* Iran warns it is 'locked and loaded' as US weighs renewed attacks (Section Feed, 2 outlets)\n* Al Jazeera cameraman killed in drone strike on hotel in Sudan (BBC News, 2 outlets)\n* Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing (Latest News, 1 outlets)\n* Uganda: I Agree With President Museveni, Uganda Cannot Industrialise By Exporting Raw Agricultural Produce (AllAfrica News: Latest, 1 outlets)\n* South Africa: 'Worse Than Crisis Point' - Hospitals Face January Blood Shortages As Festive Trauma Surges (AllAfrica News: Latest, 1 outlets)\n* Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living (Latest News, 1 outlets)\n* 'I had to overcome my instincts as a mother': Inside a police crisis negotiator's two-decade journey (Latest News, 1 outlets)\n* Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations (BBC News, 1 outlets)\n* Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid (AllAfrica News: Latest, 1 outlets)\n* South Africa: President Ramaphosa Urges South Africans to Enter 2027 With Hope and Determination (AllAfrica News: Latest, 1 outlets)"
+  "narrative": "State of the World - 2027-01-02 (extractive mode)\n\n* Democrats pledge congressional push against new US-Israeli attacks on Iran (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Brighton vs Manchester United: Premier League \u2013 teams, prediction, lineups (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Mamelodi Sundowns\u2019 Arthur Sales dies aged 24 after training-ground injury (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* France reels as \u2018unprecedented\u2019 Storm Eric leaves 550,000 without power (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Lamine Yamal available for Barcelona derby after month out with injury (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Explosions rock Baghdad\u2019s Green Zone after strikes on PMF headquarters (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* US-Israel strikes target Iran\u2019s supreme leader and other officials (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* US Media reports Israel tried to assassinate Iran\u2019s Supreme Leader (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Iran fires missiles at Israel in retaliation to US-Israeli strikes (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Uganda\u2019s Mount Elgon families fight to keep their land (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* Eyewitness captures moment US-Israel strike hits Iran (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)\n* US and Israel attack Iran again: What we know so far (Al Jazeera \u2013 Breaking News, World News and Video from Al Jazeera, 2 outlets)"
 }
